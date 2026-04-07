@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flash Competitivo CAM – Promocionalidad Feb 28 / Mar 8, 2026</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700;800;900&display=swap');
+
+:root {
+  --walmart-blue: #0071CE;
+  --walmart-blue-dark: #004C97;
+  --walmart-blue-light: #1a8de0;
+  --walmart-yellow: #FFC220;
+  --walmart-spark: #FFC220;
+  --bg: #f0f4f8;
+  --surface: #ffffff;
+  --surface2: #e8eef5;
+  --surface3: #d0dce9;
+  --text: #1a2332;
+  --text-dim: #5a6a7e;
+  --border: rgba(0,76,151,0.12);
+  --abco: #0d2d6b;
+  --abco-mid: #1a4fa0;
+  --abco-light: #2563c7;
+  --mg: #3a3d48;
+  --mg-mid: #5a5e70;
+  --mg-light: #8892a4;
+  --success: #00a651;
+  --warning: #ff6b00;
+  --cr-color: #e6a817;
+  --gt-color: #00a651;
+  --sv-color: #2563c7;
+  --hn-color: #2563c7;
+  --ni-color: #7c3aed;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Nunito Sans', 'Arial', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+/* ─── HEADER ─── */
+header {
+  background: var(--walmart-blue-dark);
+  padding: 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.25);
+}
+.header-top {
+  background: var(--walmart-blue-dark);
+  padding: 14px 32px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.spark-icon { font-size: 1.4rem; }
+.header-brand {
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: #fff;
+  letter-spacing: -0.5px;
+}
+.header-brand span { color: var(--walmart-yellow); }
+.header-dates {
+  margin-left: auto;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: #fff;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+.nav-bar {
+  background: var(--walmart-blue);
+  display: flex;
+  gap: 2px;
+  padding: 0 28px;
+  overflow-x: auto;
+}
+.nav-btn {
+  background: transparent;
+  border: none;
+  color: rgba(255,255,255,0.75);
+  padding: 11px 20px;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: .82rem;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: .5px;
+  border-bottom: 3px solid transparent;
+  transition: all .2s;
+  white-space: nowrap;
+}
+.nav-btn:hover { color: #fff; background: rgba(255,255,255,0.08); }
+.nav-btn.active { color: var(--walmart-yellow); border-bottom-color: var(--walmart-yellow); background: rgba(255,255,255,0.05); }
+
+/* ─── LAYOUT ─── */
+.content { padding: 28px 32px; max-width: 1600px; margin: 0 auto; }
+.section { display: none; }
+.section.active { display: block; }
+
+/* ─── SPARK DIVIDER ─── */
+.sec-title {
+  font-size: 1.1rem;
+  font-weight: 900;
+  color: var(--walmart-blue-dark);
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  letter-spacing: -.3px;
+}
+.sec-title .spark { color: var(--walmart-yellow); font-size: 1rem; }
+.sec-title::after { content: ''; flex: 1; height: 2px; background: linear-gradient(90deg, var(--walmart-blue-dark) 0%, transparent 100%); opacity: .15; }
+
+/* ─── KPI CARDS ─── */
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 14px; margin-bottom: 26px; }
+.kpi-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,76,151,0.07);
+  transition: transform .15s, box-shadow .15s;
+}
+.kpi-card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,76,151,0.12); }
+.kpi-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--walmart-blue); }
+.kpi-card.yellow::before { background: var(--walmart-yellow); }
+.kpi-card.green::before { background: var(--success); }
+.kpi-card.abco::before { background: var(--abco-mid); }
+.kpi-card.mg::before { background: var(--mg-mid); }
+.kpi-card.warn::before { background: var(--warning); }
+.kpi-label { font-size: .65rem; color: var(--text-dim); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 8px; font-weight: 700; }
+.kpi-value { font-size: 2.2rem; font-weight: 900; color: var(--walmart-blue-dark); line-height: 1; }
+.kpi-card.yellow .kpi-value { color: #b37a00; }
+.kpi-card.green .kpi-value { color: var(--success); }
+.kpi-card.abco .kpi-value { color: var(--abco-mid); }
+.kpi-card.mg .kpi-value { color: var(--mg-mid); }
+.kpi-card.warn .kpi-value { color: var(--warning); }
+.kpi-sub { font-size: .7rem; color: var(--text-dim); margin-top: 5px; font-weight: 600; }
+
+/* ─── 2-col grid ─── */
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 24px; }
+@media(max-width: 900px) { .two-col { grid-template-columns: 1fr; } }
+.three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 18px; margin-bottom: 24px; }
+@media(max-width: 900px) { .three-col { grid-template-columns: 1fr; } }
+
+/* ─── CHART BOXES ─── */
+.chart-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px 22px;
+  box-shadow: 0 2px 8px rgba(0,76,151,0.05);
+}
+.chart-title {
+  font-size: .7rem;
+  color: var(--text-dim);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.chart-title .dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+.dot-blue { background: var(--walmart-blue); }
+.dot-yellow { background: var(--walmart-yellow); }
+.dot-abco { background: var(--abco-mid); }
+.dot-mg { background: var(--mg-mid); }
+.dot-green { background: var(--success); }
+
+/* ─── BAR ROWS ─── */
+.bar-row { display: flex; align-items: center; gap: 10px; margin-bottom: 9px; }
+.bar-label { font-size: .76rem; width: 140px; flex-shrink: 0; color: var(--text); font-weight: 600; }
+.bar-label.sm { width: 110px; }
+.bar-track { flex: 1; background: var(--surface2); border-radius: 4px; height: 24px; overflow: hidden; }
+.bar-fill {
+  height: 100%; border-radius: 4px;
+  display: flex; align-items: center; padding-left: 8px;
+  transition: width .9s cubic-bezier(.4,0,.2,1);
+  min-width: 30px;
+}
+.bar-fill span { font-size: .7rem; font-weight: 800; color: #fff; white-space: nowrap; }
+.bar-blue { background: linear-gradient(90deg, var(--walmart-blue-dark), var(--walmart-blue-light)); }
+.bar-yellow { background: linear-gradient(90deg, #b37a00, var(--walmart-yellow)); }
+.bar-abco { background: linear-gradient(90deg, var(--abco), var(--abco-light)); }
+.bar-mg { background: linear-gradient(90deg, var(--mg), var(--mg-mid)); }
+.bar-green { background: linear-gradient(90deg, #007a3d, var(--success)); }
+.bar-warn { background: linear-gradient(90deg, #c44800, var(--warning)); }
+.bar-purple { background: linear-gradient(90deg, #5b21b6, #7c3aed); }
+.bar-cr { background: linear-gradient(90deg, #b37a00, #e6a817); }
+.bar-gt { background: linear-gradient(90deg, #007a3d, #00a651); }
+.bar-sv { background: linear-gradient(90deg, #1d4ed8, #60a5fa); }
+.bar-ni { background: linear-gradient(90deg, #5b21b6, #a78bfa); }
+
+/* ─── TABLES ─── */
+.table-wrap { overflow-x: auto; margin-bottom: 24px; border-radius: 12px; border: 1px solid var(--border); box-shadow: 0 2px 8px rgba(0,76,151,0.05); }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .78rem;
+  background: var(--surface);
+}
+thead th {
+  background: var(--walmart-blue-dark);
+  color: #fff;
+  padding: 11px 14px;
+  font-size: .68rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 800;
+  text-align: left;
+  white-space: nowrap;
+}
+tbody td { padding: 9px 14px; border-bottom: 1px solid var(--border); vertical-align: middle; line-height: 1.4; }
+tbody tr:last-child td { border-bottom: none; }
+tbody tr:hover td { background: rgba(0,113,206,0.04); }
+tbody tr:nth-child(even) td { background: rgba(0,113,206,0.02); }
+tbody tr:nth-child(even):hover td { background: rgba(0,113,206,0.04); }
+.td-retailer { font-weight: 800; font-size: .82rem; color: var(--walmart-blue-dark); white-space: nowrap; }
+.td-promo { color: var(--text); font-weight: 600; }
+.td-dates { font-family: monospace; color: var(--text-dim); font-size: .7rem; white-space: nowrap; }
+.td-disc { font-weight: 900; font-size: .95rem; color: var(--walmart-blue-dark); }
+.td-disc.high { color: var(--warning); }
+
+/* ─── TAGS / BADGES ─── */
+.tag {
+  display: inline-block;
+  font-size: .62rem;
+  font-weight: 800;
+  letter-spacing: .5px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.tag-abco { background: rgba(13,45,107,0.1); color: var(--abco-mid); border: 1px solid rgba(13,45,107,0.2); }
+.tag-mg { background: rgba(58,61,72,0.1); color: var(--mg-mid); border: 1px solid rgba(58,61,72,0.2); }
+.tag-fv { background: rgba(0,166,81,0.1); color: #007a3d; border: 1px solid rgba(0,166,81,0.25); }
+.tag-tec { background: rgba(0,113,206,0.1); color: var(--walmart-blue); border: 1px solid rgba(0,113,206,0.25); }
+.tag-hog { background: rgba(124,58,237,0.1); color: #6d28d9; border: 1px solid rgba(124,58,237,0.25); }
+.tag-car { background: rgba(220,38,38,0.1); color: #b91c1c; border: 1px solid rgba(220,38,38,0.25); }
+.tag-beb { background: rgba(255,107,0,0.1); color: #c44800; border: 1px solid rgba(255,107,0,0.25); }
+.tag-mix { background: rgba(255,194,32,0.15); color: #7a5900; border: 1px solid rgba(255,194,32,0.35); }
+.tag-est { background: rgba(16,185,129,0.1); color: #065f46; border: 1px solid rgba(16,185,129,0.25); }
+.tag-lic { background: rgba(236,72,153,0.1); color: #be185d; border: 1px solid rgba(236,72,153,0.25); }
+.tag-est2 { background: rgba(245,158,11,0.12); color: #92400e; border: 1px solid rgba(245,158,11,0.3); }
+.badge-estimada {
+  background: rgba(255,107,0,0.15);
+  color: var(--warning);
+  border: 1px solid rgba(255,107,0,0.3);
+  font-size: .6rem;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 8px;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+}
+
+/* ─── SEGMENT CARDS (ABCO / MG) ─── */
+.seg-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 24px; }
+@media(max-width: 760px){ .seg-grid { grid-template-columns: 1fr; } }
+.seg-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,76,151,0.05);
+}
+.seg-card.abco { border-top: 4px solid var(--abco-mid); }
+.seg-card.mg { border-top: 4px solid var(--mg-mid); }
+.seg-card-title {
+  font-size: .95rem;
+  font-weight: 900;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.seg-card-title.abco { color: var(--abco-mid); }
+.seg-card-title.mg { color: var(--mg-mid); }
+.seg-row { display: flex; justify-content: space-between; align-items: flex-start; padding: 8px 0; border-bottom: 1px solid var(--border); gap: 8px; }
+.seg-row:last-child { border-bottom: none; }
+.seg-country { font-size: .75rem; font-weight: 700; color: var(--text-dim); display: flex; align-items: center; gap: 5px; min-width: 70px; }
+.seg-detail { font-size: .76rem; color: var(--text); flex: 1; text-align: left; padding: 0 8px; font-weight: 600; }
+.seg-disc { font-size: .95rem; font-weight: 900; white-space: nowrap; }
+.seg-disc.abco { color: var(--abco-mid); }
+.seg-disc.mg { color: var(--mg-mid); }
+
+/* ─── LEADER CARDS ─── */
+.leader-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; margin-bottom: 24px; }
+.leader-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 2px 8px rgba(0,76,151,0.05);
+  position: relative;
+  overflow: hidden;
+}
+.leader-card::after {
+  content: '★';
+  position: absolute;
+  top: 10px; right: 14px;
+  font-size: 1.2rem;
+  color: var(--walmart-yellow);
+  opacity: .7;
+}
+.leader-ctry { font-size: .62rem; letter-spacing: 2px; text-transform: uppercase; color: var(--text-dim); margin-bottom: 3px; font-weight: 800; }
+.leader-name { font-size: 1.3rem; font-weight: 900; color: var(--walmart-blue-dark); margin-bottom: 8px; }
+.leader-reason { font-size: .76rem; color: var(--text-dim); line-height: 1.5; font-weight: 600; }
+.leader-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 10px; }
+
+/* ─── INSIGHT BOXES ─── */
+.insight { background: var(--surface); border: 1px solid rgba(0,113,206,0.2); border-left: 4px solid var(--walmart-blue); border-radius: 8px; padding: 14px 18px; margin-bottom: 12px; }
+.insight.yellow { border-left-color: var(--walmart-yellow); }
+.insight.warn { border-left-color: var(--warning); }
+.insight.green { border-left-color: var(--success); }
+.insight p { font-size: .82rem; line-height: 1.65; color: var(--text); font-weight: 600; }
+.insight strong { color: var(--walmart-blue-dark); }
+.insight.yellow strong { color: #7a5900; }
+.insight.warn strong { color: var(--warning); }
+.insight.green strong { color: var(--success); }
+
+/* ─── COUNTRY HEADER ─── */
+.country-hdr {
+  background: var(--walmart-blue-dark);
+  border-radius: 12px;
+  padding: 16px 22px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  color: #fff;
+}
+.country-flag { font-size: 2rem; }
+.country-title { font-size: 1.6rem; font-weight: 900; letter-spacing: -0.5px; }
+.country-pills { display: flex; gap: 8px; flex-wrap: wrap; margin-left: auto; }
+.cpill { font-size: .7rem; font-weight: 800; padding: 4px 12px; border-radius: 12px; border: 1px solid; }
+.cpill-total { background: rgba(255,194,32,0.25); color: var(--walmart-yellow); border-color: rgba(255,194,32,0.5); }
+.cpill-abco { background: rgba(255,255,255,0.15); color: #fff; border-color: rgba(255,255,255,0.3); }
+.cpill-mg { background: rgba(200,210,230,0.15); color: #c0ccdd; border-color: rgba(200,210,230,0.25); }
+
+/* ─── CARDS GRID ─── */
+.promo-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; margin-bottom: 24px; }
+.pc {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+  box-shadow: 0 1px 5px rgba(0,76,151,0.06);
+  transition: transform .15s, box-shadow .15s;
+}
+.pc:hover { transform: translateY(-1px); box-shadow: 0 4px 14px rgba(0,76,151,0.1); }
+.pc-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px; gap: 6px; }
+.pc-retailer { font-weight: 900; font-size: .88rem; color: var(--walmart-blue-dark); }
+.pc-name { font-size: .8rem; color: var(--text); line-height: 1.45; margin-bottom: 8px; font-weight: 600; }
+.pc-footer { display: flex; justify-content: space-between; align-items: center; }
+.pc-dates { font-family: monospace; font-size: .68rem; color: var(--text-dim); }
+.pc-disc { font-size: 1.1rem; font-weight: 900; color: var(--walmart-blue-dark); }
+.pc-disc.high { color: var(--warning); }
+.pc-bar { height: 3px; background: var(--surface2); border-radius: 2px; margin-top: 9px; overflow: hidden; }
+.pc-bar-fill { height: 100%; border-radius: 2px; background: linear-gradient(90deg, var(--walmart-blue), var(--walmart-blue-light)); }
+.pc-bar-fill.est { background: linear-gradient(90deg, var(--warning), #ffaa40); }
+
+/* ─── SCROLLBAR ─── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--surface3); border-radius: 3px; }
+
+/* ─── FOOTER ─── */
+footer {
+  background: var(--walmart-blue-dark);
+  color: rgba(255,255,255,0.6);
+  text-align: center;
+  padding: 14px;
+  font-size: .72rem;
+  font-weight: 600;
+  margin-top: 40px;
+}
+footer span { color: var(--walmart-yellow); }
+
+.mb20 { margin-bottom: 20px; }
+.mt16 { margin-top: 16px; }
+.full { grid-column: 1 / -1; }
+</style>
+</head>
+<body>
+<div style="background:#FFC220;color:#004C97;text-align:center;padding:10px 20px;font-family:'Nunito Sans',Arial,sans-serif;font-size:.88rem;font-weight:800;letter-spacing:.5px;position:sticky;top:0;z-index:200;border-bottom:3px solid #004C97;">
+  ⚠️ PROTOTIPO — Alimentado con datos reales de Scantrack. Esta no es la versión final del reporte.
+</div>
+
+<!-- ══════════════════════ HEADER ══════════════════════ -->
+<header>
+  <div class="header-top">
+    <div class="spark-icon"></div>
+    <div>
+      <div class="header-brand">Flash Competitivo <span>CAM</span></div>
+    </div>
+    <div class="header-dates">28 Feb – 8 Mar 2026</div>
+  </div>
+  <nav class="nav-bar">
+    <button class="nav-btn active" onclick="showTab('cam')">🌎 Resumen CAM</button>
+    <button class="nav-btn" onclick="showTab('abco-mg')">🔵 ABCO vs MG</button>
+    <button class="nav-btn" onclick="showTab('cr')">🇨🇷 Costa Rica</button>
+    <button class="nav-btn" onclick="showTab('gt')">🇬🇹 Guatemala</button>
+    <button class="nav-btn" onclick="showTab('sv-hn')">🇸🇻🇭🇳 SV / HN</button>
+    <button class="nav-btn" onclick="showTab('ni')">🇳🇮 Nicaragua</button>
+    <button class="nav-btn" onclick="showTab('lideres')">⭐ Líderes</button>
+    <button class="nav-btn" onclick="showTab('full')">📋 Tabla Completa</button>
+  </nav>
+</header>
+
+<!-- ══════════════════════ CONTENT ══════════════════════ -->
+<div class="content">
+
+<!-- ████████████ SECCIÓN: RESUMEN CAM ████████████ -->
+<div id="tab-cam" class="section active">
+  <div class="sec-title">Resumen CAM · 28 Feb – 8 Mar 2026</div>
+
+  <div class="kpi-grid">
+    <div class="kpi-card"><div class="kpi-label">Total Promociones</div><div class="kpi-value">72</div><div class="kpi-sub">CR + GT + SV/HN + NI</div></div>
+    <div class="kpi-card yellow"><div class="kpi-label">Con vigencia estimada</div><div class="kpi-value">14</div><div class="kpi-sub">Sin fecha de cierre definida</div></div>
+    <div class="kpi-card abco"><div class="kpi-label">Promos ABCO</div><div class="kpi-value">28</div><div class="kpi-sub">Alimentos, Beb, Carne, Online</div></div>
+    <div class="kpi-card mg"><div class="kpi-label">Promos MG</div><div class="kpi-value">22</div><div class="kpi-sub">Electro, Línea Blanca, Hogar</div></div>
+    <div class="kpi-card green"><div class="kpi-label">Desc. máx. detectado</div><div class="kpi-value">75%</div><div class="kpi-sub">Gollo CR – EL, MG, TEC</div></div>
+    <div class="kpi-card warn"><div class="kpi-label">Retailers activos</div><div class="kpi-value">24</div><div class="kpi-sub">Supermercados + Especialistas</div></div>
+    <div class="kpi-card"><div class="kpi-label">Promo más larga</div><div class="kpi-value">59d</div><div class="kpi-sub">La Curacao SV/HN – mundialista</div></div>
+    <div class="kpi-card yellow"><div class="kpi-label">Países con ABCO 2x1</div><div class="kpi-value">3</div><div class="kpi-sub">CR, GT, NI</div></div>
+  </div>
+
+  <div class="two-col">
+    <!-- Promos por país -->
+    <div class="chart-box">
+      <div class="chart-title"><div class="dot dot-blue"></div> Cantidad de Promociones por País</div>
+      <div class="bar-row"><div class="bar-label">🇨🇷 Costa Rica</div><div class="bar-track"><div class="bar-fill bar-cr" style="width:85%"><span>28 promos</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">🇬🇹 Guatemala</div><div class="bar-track"><div class="bar-fill bar-gt" style="width:75%"><span>25 promos</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">🇸🇻🇭🇳 SV / HN</div><div class="bar-track"><div class="bar-fill bar-sv" style="width:55%"><span>18 promos</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">🇳🇮 Nicaragua</div><div class="bar-track"><div class="bar-fill bar-ni" style="width:18%"><span>6 promos</span></div></div></div>
+    </div>
+
+    <!-- Categorías top descuento -->
+    <div class="chart-box">
+      <div class="chart-title"><div class="dot dot-yellow"></div> Categorías con Mayor Nivel de Descuento CAM</div>
+      <div class="bar-row"><div class="bar-label sm">EL / MG / TEC</div><div class="bar-track"><div class="bar-fill bar-mg" style="width:92%"><span>Hasta 75% – Gollo CR</span></div></div></div>
+      <div class="bar-row"><div class="bar-label sm">ABPE múltiple</div><div class="bar-track"><div class="bar-fill bar-abco" style="width:82%"><span>Hasta 70% – Gollo CR</span></div></div></div>
+      <div class="bar-row"><div class="bar-label sm">Carnes / F&V</div><div class="bar-track"><div class="bar-fill bar-green" style="width:68%"><span>50-60% – Megasuper/Selectos</span></div></div></div>
+      <div class="bar-row"><div class="bar-label sm">Herramientas</div><div class="bar-track"><div class="bar-fill bar-warn" style="width:58%"><span>50% – Cemaco GT</span></div></div></div>
+      <div class="bar-row"><div class="bar-label sm">Muebles / Hogar</div><div class="bar-track"><div class="bar-fill bar-purple" style="width:50%"><span>45-50% – Max GT / El Rey CR</span></div></div></div>
+      <div class="bar-row"><div class="bar-label sm">TEC / EL pantallas</div><div class="bar-track"><div class="bar-fill bar-blue" style="width:44%"><span>40-45% – Elektra / Max GT</span></div></div></div>
+      <div class="bar-row"><div class="bar-label sm">Bebidas / Licores</div><div class="bar-track"><div class="bar-fill bar-cr" style="width:36%"><span>2x1 / 30% – Super24 GT</span></div></div></div>
+      <div class="bar-row"><div class="bar-label sm">Quesos / Lácteos</div><div class="bar-track"><div class="bar-fill bar-green" style="width:30%"><span>30% – Automercado CR</span></div></div></div>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <!-- Mecanismos de descuento -->
+    <div class="chart-box">
+      <div class="chart-title"><div class="dot dot-abco"></div> Mecanismos Promocionales CAM</div>
+      <div class="bar-row"><div class="bar-label">% descuento directo</div><div class="bar-track"><div class="bar-fill bar-blue" style="width:88%"><span>31 promos</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">2x1 / 3x2 / nxm</div><div class="bar-track"><div class="bar-fill bar-abco" style="width:65%"><span>18 promos</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">Puntos / acumulación</div><div class="bar-track"><div class="bar-fill bar-cr" style="width:22%"><span>3 promos</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">Tarjeta bancaria</div><div class="bar-track"><div class="bar-fill bar-gt" style="width:20%"><span>3 promos</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">Sorteo / regalo</div><div class="bar-track"><div class="bar-fill bar-purple" style="width:22%"><span>4 promos</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">Envío gratis / online</div><div class="bar-track"><div class="bar-fill bar-sv" style="width:18%"><span>3 promos</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">Cuotas sin intereses</div><div class="bar-track"><div class="bar-fill bar-mg" style="width:12%"><span>2 promos</span></div></div></div>
+    </div>
+
+    <!-- Duración de promos -->
+    <div class="chart-box">
+      <div class="chart-title"><div class="dot dot-mg"></div> Distribución por Duración de Vigencia</div>
+      <div class="bar-row"><div class="bar-label">1–3 días</div><div class="bar-track"><div class="bar-fill bar-warn" style="width:35%"><span>8 promos</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">4–7 días</div><div class="bar-track"><div class="bar-fill bar-blue" style="width:55%"><span>14 promos</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">8–14 días</div><div class="bar-track"><div class="bar-fill bar-cr" style="width:42%"><span>11 promos</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">15–30 días</div><div class="bar-track"><div class="bar-fill bar-abco" style="width:60%"><span>16 promos</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">&gt;30 días / mes</div><div class="bar-track"><div class="bar-fill bar-mg" style="width:38%"><span>9 promos</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">Sin vigencia definida</div><div class="bar-track"><div class="bar-fill bar-purple" style="width:50%"><span>14 promos estimadas</span></div></div></div>
+    </div>
+  </div>
+
+  <div class="sec-title mt16">Insights Clave CAM</div>
+  <div class="insight yellow"><p>⭐ <strong>Semana altamente activa.</strong> CR es el país con mayor densidad promocional (28 promos), seguido de GT (25). La semana del 3–5 mar concentra el mayor volumen de activaciones en todos los países.</p></div>
+  <div class="insight"><p>🔵 <strong>ABCO bajo presión en todos los países:</strong> Megasuper CR lidera con 2x1, 3x2, 4x3 en múltiples días. La Torre GT tiene 2x1 en +2,500 productos. La Colonia HN y Selectos SV también activos en ABPE.</p></div>
+  <div class="insight warn"><p>⚠️ <strong>14 promociones sin vigencia definida</strong> – se estima continuidad en marzo. Principalmente en GT (Cemaco, PriceSmart, La Torre) y SV/HN (La Curacao, Diunsa). Implica riesgo de extensión competitiva.</p></div>
+  <div class="insight green"><p>📦 <strong>MG / EL bajo fuerte promoción en CR y GT:</strong> Gollo CR ofrece hasta 75% en EL/MG/TEC. Elektra GT 40–45% en TEC/EL. Max GT 45% en TEC/EL. Indica presión sobre categorías de duraderos.</p></div>
+  <div class="insight"><p>🏆 <strong>Líderes por país:</strong> CR → Megasuper (mayor frecuencia + mecanismos múltiples) | GT → La Torre (2x1 ABPE masivo) | SV/HN → La Colonia (mayor cobertura de categorías) | NI → Ahorra Más (más amplia)</p></div>
+</div>
+
+<!-- ████████████ SECCIÓN: ABCO VS MG ████████████ -->
+<div id="tab-abco-mg" class="section">
+  <div class="sec-title">Segmento ABCO vs MG</div>
+
+  <div class="kpi-grid">
+    <div class="kpi-card abco"><div class="kpi-label">Promos ABCO CAM</div><div class="kpi-value">28</div><div class="kpi-sub">Todos los países</div></div>
+    <div class="kpi-card mg"><div class="kpi-label">Promos MG CAM</div><div class="kpi-value">22</div><div class="kpi-sub">TEC, EL, Hogar, Motos</div></div>
+    <div class="kpi-card abco"><div class="kpi-label">Desc. prom. ABCO</div><div class="kpi-value">2x1</div><div class="kpi-sub">Mecanismo dominante</div></div>
+    <div class="kpi-card mg"><div class="kpi-label">Desc. prom. MG</div><div class="kpi-value">40%</div><div class="kpi-sub">Descuento directo típico</div></div>
+    <div class="kpi-card abco"><div class="kpi-label">Máx. desc. ABCO</div><div class="kpi-value">70%</div><div class="kpi-sub">Gollo CR – aniversario</div></div>
+    <div class="kpi-card mg"><div class="kpi-label">Máx. desc. MG</div><div class="kpi-value">75%</div><div class="kpi-sub">Gollo CR – EL/MG/TEC</div></div>
+  </div>
+
+  <div class="seg-grid">
+    <!-- ABCO por país -->
+    <div class="seg-card abco">
+      <div class="seg-card-title abco">🔵 ABCO – Detalle por País y Retailer</div>
+
+      <div class="seg-row">
+        <div class="seg-country">🇨🇷 <b>CR</b></div>
+        <div class="seg-detail">Megasuper: 2x1, 3x2, 4x3, 60% carnes (múltiples días semana). AutoMercado: 40% F&V. Peri: "Aquí inicia el verano" carnes/mariscos. Pequeño Mundo: 10% ABPE. Max Bodega: "Siempre Fresco" F&V + carnes (semanal)</div>
+        <div class="seg-disc abco">2x1–4x3</div>
+      </div>
+      <div class="seg-row">
+        <div class="seg-country">🇬🇹 <b>GT</b></div>
+        <div class="seg-detail">La Torre: 2x1 en +2,500 productos ABPE (26 feb–4 mar, estimado mes). EconoSuper: 2x1 en ABPE (26 feb–4 mar est.). Super del Barrio: "Mega ahorron" 2x en ABPE. Bodegona: 20% 2x cereales, yogurt, té. Suma: "Festival del taco" 2x ABCOPE</div>
+        <div class="seg-disc abco">2x1</div>
+      </div>
+      <div class="seg-row">
+        <div class="seg-country">🇸🇻🇭🇳 <b>SV/HN</b></div>
+        <div class="seg-detail">Selectos: 25–40% ABPE (Mega Canasta). La Colonia: "Arte de comer bien" desc. carnes, 2do 50% ABCO. "Especial de abarrotes" hasta 26% ABPE, "Inicia el día" 15% ABPE</div>
+        <div class="seg-disc abco">15–50%</div>
+      </div>
+      <div class="seg-row">
+        <div class="seg-country">🇳🇮 <b>NI</b></div>
+        <div class="seg-detail">Super Express: "Super Precio" desc. especiales ABCOPE y mascotas (hasta 2 mar). Ahorra Más: "Ahorratón" desc. PE, 2x (semanal). La Colonia NI: 5% c/tarjeta BAC todo el mes</div>
+        <div class="seg-disc abco">5–2x</div>
+      </div>
+    </div>
+
+    <!-- MG por país -->
+    <div class="seg-card mg">
+      <div class="seg-card-title mg">⚫ MG – Detalle por País y Retailer</div>
+
+      <div class="seg-row">
+        <div class="seg-country">🇨🇷 <b>CR</b></div>
+        <div class="seg-detail">Gollo: hasta 75% EL/MG/TEC (23 feb–1 mar "Irrepetibles"), 50% TVs (2 mar), 50% muebles/colchones, 50% artículos selec. Gollo Aniversario: hasta 70% en +100K artículos (2–5 mar). PriceSmart: 10% AB y EL semana verano. El Rey: hasta 60% artículos selec., "Muebles" 20% ecomm</div>
+        <div class="seg-disc mg">30–75%</div>
+      </div>
+      <div class="seg-row">
+        <div class="seg-country">🇬🇹 <b>GT</b></div>
+        <div class="seg-detail">Cemaco: 35% piscinas/toallas/hogar verano, 25% muebles ext./terraza, 50% herramientas. Max: 45% TEC/EL ("Tecnología y Estilo"), 45% "Honor week" TEC/EL, 11% proteína online, 20% sonido/tec. Elektra: 35% TVs, 25% MG/motos. Siman GT: 40% MG, 25% ropa interior.</div>
+        <div class="seg-disc mg">11–50%</div>
+      </div>
+      <div class="seg-row">
+        <div class="seg-country">🇸🇻🇭🇳 <b>SV/HN</b></div>
+        <div class="seg-detail">La Curacao: 40% MG/EL/Hogar (mundialista), 35% lámparas. Siman: 40% MG, 25% ropa interior. Diunsa: EL/Línea Blanca/TEC, motocicletas/cuatrimotos, liquidación EL maletines, hogar desde L19. La Curacao HN: TEC, EL, celulares, repuestos moto+auto 10% adic.</div>
+        <div class="seg-disc mg">10–40%</div>
+      </div>
+      <div class="seg-row">
+        <div class="seg-country">🇳🇮 <b>NI</b></div>
+        <div class="seg-detail">El Gallo Más Gallo: "Credigallo al instante" desc. + crédito en MG/EL/TEC (hasta 3 mar). Ahorra Más: "Ahorratón" incluye MG/PE. No se identificaron promos MG especializadas adicionales.</div>
+        <div class="seg-disc mg">Créd+%</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div class="chart-box">
+      <div class="chart-title"><div class="dot dot-abco"></div> ABCO – Retailers más activos CAM</div>
+      <div class="bar-row"><div class="bar-label sm">Megasuper CR</div><div class="bar-track"><div class="bar-fill bar-abco" style="width:95%"><span>7 activaciones en semana</span></div></div></div>
+      <div class="bar-row"><div class="bar-label sm">La Torre GT</div><div class="bar-track"><div class="bar-fill bar-abco" style="width:80%"><span>2x1 +2,500 prods / mes</span></div></div></div>
+      <div class="bar-row"><div class="bar-label sm">La Colonia HN</div><div class="bar-track"><div class="bar-fill bar-abco" style="width:70%"><span>6 promos ABCO activas</span></div></div></div>
+      <div class="bar-row"><div class="bar-label sm">Super del Barrio GT</div><div class="bar-track"><div class="bar-fill bar-abco" style="width:58%"><span>Mega ahorrón + ofertas mercado</span></div></div></div>
+      <div class="bar-row"><div class="bar-label sm">Selectos SV</div><div class="bar-track"><div class="bar-fill bar-abco" style="width:50%"><span>Mega Canasta + cortes</span></div></div></div>
+      <div class="bar-row"><div class="bar-label sm">EconoSuper GT</div><div class="bar-track"><div class="bar-fill bar-abco" style="width:42%"><span>2x1 ABPE mes estimado</span></div></div></div>
+      <div class="bar-row"><div class="bar-label sm">Peri CR</div><div class="bar-track"><div class="bar-fill bar-abco" style="width:38%"><span>Carnes+mariscos semana</span></div></div></div>
+    </div>
+    <div class="chart-box">
+      <div class="chart-title"><div class="dot dot-mg"></div> MG – Retailers más agresivos CAM</div>
+      <div class="bar-row"><div class="bar-label sm">Gollo CR</div><div class="bar-track"><div class="bar-fill bar-mg" style="width:98%"><span>75% – máx. región</span></div></div></div>
+      <div class="bar-row"><div class="bar-label sm">Max GT</div><div class="bar-track"><div class="bar-fill bar-mg" style="width:78%"><span>45% TEC/EL múlt. campañas</span></div></div></div>
+      <div class="bar-row"><div class="bar-label sm">Cemaco GT</div><div class="bar-track"><div class="bar-fill bar-mg" style="width:68%"><span>50% herramientas+verano</span></div></div></div>
+      <div class="bar-row"><div class="bar-label sm">El Rey CR</div><div class="bar-track"><div class="bar-fill bar-mg" style="width:58%"><span>60% artículos seleccionados</span></div></div></div>
+      <div class="bar-row"><div class="bar-label sm">La Curacao SV</div><div class="bar-track"><div class="bar-fill bar-mg" style="width:50%"><span>40% MG/EL/Hogar Mundial</span></div></div></div>
+      <div class="bar-row"><div class="bar-label sm">Elektra GT</div><div class="bar-track"><div class="bar-fill bar-mg" style="width:42%"><span>35% TVs + 25% MG</span></div></div></div>
+      <div class="bar-row"><div class="bar-label sm">Diunsa HN</div><div class="bar-track"><div class="bar-fill bar-mg" style="width:35%"><span>Liquidación EL+motos+hogar</span></div></div></div>
+    </div>
+  </div>
+
+  <div class="insight yellow"><p>⭐ <strong>ABCO:</strong> La Torre GT es la mayor amenaza en ABPE con 2x1 en más de 2,500 productos estimado para todo marzo. Megasuper CR activa 7 formatos distintos en la semana (sáb, dom, lun-mar, mié, jue, vie-sáb, dom). Implica cobertura total de la semana de compra.</p></div>
+  <div class="insight warn"><p>⚠️ <strong>MG:</strong> Gollo CR es el competidor más agresivo de la región con descuentos de hasta 75% en TEC/MG/EL durante su campaña de aniversario (2–5 mar). Riesgo real de desplazamiento de demanda en electro y línea blanca.</p></div>
+</div>
+
+<!-- ████████████ SECCIÓN: COSTA RICA ████████████ -->
+<div id="tab-cr" class="section">
+  <div class="country-hdr">
+    <div class="country-flag">🇨🇷</div>
+    <div>
+      <div class="country-title">Costa Rica</div>
+      <div style="font-size:.78rem;opacity:.75;font-weight:700;">28 Feb – 8 Mar 2026</div>
+    </div>
+    <div class="country-pills">
+      <div class="cpill cpill-total">28 promos</div>
+      <div class="cpill cpill-abco">ABCO fuerte</div>
+      <div class="cpill cpill-mg">MG agresivo</div>
+    </div>
+  </div>
+
+  <div class="sec-title">MEGASUPER – Mayor actividad de la semana</div>
+  <div class="promo-cards">
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MEGASUPER</div><span class="tag tag-car">Carnes / F&V</span></div><div class="pc-name">"Sábado de doble ahorro" 50%, 2x1 carnes, F&V, ABPE</div><div class="pc-footer"><div class="pc-dates">28 feb · 7 mar</div><div class="pc-disc high">50%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:88%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MEGASUPER</div><span class="tag tag-mix">ABPE + MG</span></div><div class="pc-name">"Domingo de buen vivir" 50%, 3x2, 4x3 ABPE, carnes y F&V</div><div class="pc-footer"><div class="pc-dates">1 mar · 8 mar</div><div class="pc-disc">50%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:90%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MEGASUPER</div><span class="tag tag-abco">ABCO</span></div><div class="pc-name">"Arranca la semana" 2x, 3x ABCOPE, artículos para bebés, 60% en carnes</div><div class="pc-footer"><div class="pc-dates">2 mar</div><div class="pc-disc high">60% carnes</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:80%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MEGASUPER</div><span class="tag tag-fv">F&V</span></div><div class="pc-name">"Solo por Lunes y Martes" 3x2 hasta 40% en F&V, ABPE</div><div class="pc-footer"><div class="pc-dates">2–3 mar</div><div class="pc-disc">40%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:55%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MEGASUPER</div><span class="tag tag-mix">Online</span></div><div class="pc-name">"Tus compras en línea" 20% de descuento online</div><div class="pc-footer"><div class="pc-dates">2–4 mar</div><div class="pc-disc">20%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:35%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MEGASUPER</div><span class="tag tag-abco">ABPE</span></div><div class="pc-name">"Miércoles" 4x3, 25% ABPE</div><div class="pc-footer"><div class="pc-dates">4 mar</div><div class="pc-disc">25%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:40%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MEGASUPER</div><span class="tag tag-fv">F&V</span></div><div class="pc-name">2x1 cebolla, manga, lechuga, 40% papa, manzana, yuca</div><div class="pc-footer"><div class="pc-dates">4 mar</div><div class="pc-disc">40% F&V</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:55%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MEGASUPER</div><span class="tag tag-est2">Puntos</span></div><div class="pc-name">"Entrada a clases" 350 tablets al acumular 75,000 pts + 75,000 colones</div><div class="pc-footer"><div class="pc-dates">4–6 mar</div><div class="pc-disc">Puntos</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:30%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MEGASUPER</div><span class="tag tag-car">Tradición</span></div><div class="pc-name">"Tradición y frescura" 50%, 2x, 3x2 en ABPE</div><div class="pc-footer"><div class="pc-dates">5 mar</div><div class="pc-disc">50%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:80%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MEGASUPER</div><span class="tag tag-car">Carnes</span></div><div class="pc-name">"Al fin viernes" 2x1–20% ABCOPE / "Viernes Mega Carnicero" hasta 50% en carnes</div><div class="pc-footer"><div class="pc-dates">6 mar</div><div class="pc-disc high">50%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:85%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MEGASUPER</div><span class="tag tag-fv">F&V</span></div><div class="pc-name">"A precio de finca" Descuentos en F&V</div><div class="pc-footer"><div class="pc-dates">6 mar</div><div class="pc-disc">F&V</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:35%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MEGASUPER</div><span class="tag tag-mix">Mix</span></div><div class="pc-name">"Sábado de doble ahorro" 50%, 2x1 carnes, F&V, ABPE</div><div class="pc-footer"><div class="pc-dates">7 mar</div><div class="pc-disc high">50%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:88%"></div></div></div>
+  </div>
+
+  <div class="sec-title">AutoMercado, Peri, Max Bodega (Makro), PriceSmart</div>
+  <div class="promo-cards">
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">AUTOMERCADO</div><span class="tag tag-mix">Limpieza</span></div><div class="pc-name">"Promos Irresistibles" limpieza 30% (semana)</div><div class="pc-footer"><div class="pc-dates">28 feb–8 mar</div><div class="pc-disc">30%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:40%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">AUTOMERCADO</div><span class="tag tag-est2">Sorteo</span></div><div class="pc-name">"Te llevan a disfrutar del festival PIC-NIC" sorteo 4 entradas dobles</div><div class="pc-footer"><div class="pc-dates">23 feb–9 mar</div><div class="pc-disc">Sorteo</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:30%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">AUTOMERCADO</div><span class="tag tag-fv">F&V</span></div><div class="pc-name">"Día de campo" 40% en F&V, bebidas</div><div class="pc-footer"><div class="pc-dates">4 mar</div><div class="pc-disc">40%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:55%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">AUTOMERCADO</div><span class="tag tag-mix">Quesos</span></div><div class="pc-name">"Tour del queso" 30% en quesos</div><div class="pc-footer"><div class="pc-dates">5 mar</div><div class="pc-disc">30%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:40%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">AUTOMERCADO</div><span class="tag tag-mix">Postres</span></div><div class="pc-name">"Días deleite" Descuento en postres (28 feb y 7 mar)</div><div class="pc-footer"><div class="pc-dates">28 feb · 7 mar</div><div class="pc-disc">Desc.</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:25%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">AUTOMERCADO</div><span class="tag tag-mix">Verano</span></div><div class="pc-name">"Momentos que saben a verano" Descuento en ABPE</div><div class="pc-footer"><div class="pc-dates">2–3 mar</div><div class="pc-disc">Desc.</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:30%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">PERI</div><span class="tag tag-car">Carnes+Mix</span></div><div class="pc-name">"Todo suma" Descuentos en carne, ABPE, bebidas, F&V (17 feb–1 mar)</div><div class="pc-footer"><div class="pc-dates">17 feb–1 mar</div><div class="pc-disc">Desc.</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:35%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">PERI</div><span class="tag tag-car">Carnes+Mariscos</span></div><div class="pc-name">"Aquí inicia el verano" Descuentos en carnes y mariscos</div><div class="pc-footer"><div class="pc-dates">2–8 mar</div><div class="pc-disc">Desc.</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:35%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MAX BODEGA</div><span class="tag tag-fv">F&V+Carnes</span></div><div class="pc-name">"Siempre fresco" F&V + carnes con descuentos (semanal)</div><div class="pc-footer"><div class="pc-dates">Semanal</div><div class="pc-disc">Desc.</div></div><div class="pc-bar"><div class="pc-bar-fill est" style="width:40%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MAX BODEGA</div><span class="tag tag-est">Escolar</span></div><div class="pc-name">"Todo y más" Descuentos escolar y ABPE</div><div class="pc-footer"><div class="pc-dates">14 ene–15 mar</div><div class="pc-disc">Desc.</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:35%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">PRICESMART</div><span class="tag tag-tec">AB + EL</span></div><div class="pc-name">"WOW de la semana edición verano" 10% AB y EL</div><div class="pc-footer"><div class="pc-dates">26 feb – sin espec. mar<span class="badge-estimada ml6">estimada</span></div><div class="pc-disc">10%</div></div><div class="pc-bar"><div class="pc-bar-fill est" style="width:20%"></div></div></div>
+  </div>
+
+  <div class="sec-title">Gollo, El Rey, Pequeño Mundo, Monge (MG / Especialistas)</div>
+  <div class="promo-cards">
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">GOLLO</div><span class="tag tag-mg">EL/MG/TEC</span></div><div class="pc-name">"Sí a todo" Descuentos motos, accesorios moto, MG, EL, TEC</div><div class="pc-footer"><div class="pc-dates">20 feb–3 mar</div><div class="pc-disc">Desc.</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:55%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">GOLLO</div><span class="tag tag-mg">TVs</span></div><div class="pc-name">"Todo para las fiebres mundialistas" 50% TVs, 30% MG</div><div class="pc-footer"><div class="pc-dates">2 mar</div><div class="pc-disc high">50% TVs</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:78%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">GOLLO</div><span class="tag tag-hog">Muebles</span></div><div class="pc-name">"Gran feria de muebles y colchones" City Mall</div><div class="pc-footer"><div class="pc-dates">26 feb–1 mar</div><div class="pc-disc">Desc.</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:45%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">GOLLO</div><span class="tag tag-mg">MG/EL/Hogar</span></div><div class="pc-name">"Hasta 50% en artículos seleccionados" MG, EL, Hogar</div><div class="pc-footer"><div class="pc-dates">27 feb–2 mar</div><div class="pc-disc high">50%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:78%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">GOLLO</div><span class="tag tag-mg">EL/MG/TEC</span></div><div class="pc-name">"Precios Irrepetibles" hasta 75% en EL, MG, TEC</div><div class="pc-footer"><div class="pc-dates">23 feb–1 mar</div><div class="pc-disc high">75%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:100%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">GOLLO</div><span class="tag tag-mg">Aniversario</span></div><div class="pc-name">"Precios de aniversario" hasta 70% en +100 mil artículos</div><div class="pc-footer"><div class="pc-dates">2–5 mar</div><div class="pc-disc high">70%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:96%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">GOLLO</div><span class="tag tag-mg">Motos</span></div><div class="pc-name">"Expo Moto" Descuentos en motocicletas</div><div class="pc-footer"><div class="pc-dates">13 feb–1 mar</div><div class="pc-disc">Desc.</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:40%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">GOLLO</div><span class="tag tag-tec">Telstar</span></div><div class="pc-name">"Resolvé con Telstar" Descuentos Telstar</div><div class="pc-footer"><div class="pc-dates">28 feb</div><div class="pc-disc">Desc.</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:25%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">EL REY</div><span class="tag tag-mg">Artículos selec.</span></div><div class="pc-name">"El rey del ahorro" hasta 60% artículos seleccionados</div><div class="pc-footer"><div class="pc-dates">27 feb–5 abr</div><div class="pc-disc high">60%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:88%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">EL REY</div><span class="tag tag-mix">Verano</span></div><div class="pc-name">"Que empieza la diversión" 30% verano</div><div class="pc-footer"><div class="pc-dates">31 mar</div><div class="pc-disc">30%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:40%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">EL REY</div><span class="tag tag-hog">Muebles E-comm</span></div><div class="pc-name">"Muebles" 20% ecommerce</div><div class="pc-footer"><div class="pc-dates">1 feb–30 abr</div><div class="pc-disc">20%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:30%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">EL REY</div><span class="tag tag-est2">Sorteo</span></div><div class="pc-name">Sorteo licuadora y horno Black + Decker</div><div class="pc-footer"><div class="pc-dates">16 feb–16 mar</div><div class="pc-disc">Sorteo</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:25%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">PEQUEÑO MUNDO</div><span class="tag tag-abco">ABPE+Acces.</span></div><div class="pc-name">10% ABPE, accesorios, muebles, organizadores (15 días)</div><div class="pc-footer"><div class="pc-dates">~28 feb–14 mar</div><div class="pc-disc">10%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:20%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MONGE</div><span class="tag tag-mix">Online</span></div><div class="pc-name">"5% descuento en tu primera compra" Online</div><div class="pc-footer"><div class="pc-dates">Hasta 31 mar</div><div class="pc-disc">5%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:15%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MONGE</div><span class="tag tag-est2">Sorteo</span></div><div class="pc-name">"Sorteo de aniversario" Sorteo productos ninja</div><div class="pc-footer"><div class="pc-dates">Hasta 1 abr</div><div class="pc-disc">Sorteo</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:20%"></div></div></div>
+  </div>
+
+  <div class="insight yellow"><p>⭐ <strong>CR es el país con mayor intensidad promocional de la región.</strong> Megasuper cubre todos los días de la semana con mecánicas distintas (50% sáb, 3x2 dom, 2x lun-mar, 4x3 mié, "Tradición" jue, viernes carnicero, y más). Gollo realiza su campaña de Aniversario con hasta 70% en +100K artículos (2–5 mar).</p></div>
+</div>
+
+<!-- ████████████ SECCIÓN: GUATEMALA ████████████ -->
+<div id="tab-gt" class="section">
+  <div class="country-hdr">
+    <div class="country-flag">🇬🇹</div>
+    <div>
+      <div class="country-title">Guatemala</div>
+      <div style="font-size:.78rem;opacity:.75;font-weight:700;">28 Feb – 8 Mar 2026</div>
+    </div>
+    <div class="country-pills">
+      <div class="cpill cpill-total">25 promos</div>
+      <div class="cpill cpill-abco">ABPE dominante</div>
+      <div class="cpill cpill-mg">TEC/EL activo</div>
+    </div>
+  </div>
+
+  <div class="sec-title">Supermercados – ABCO</div>
+  <div class="promo-cards">
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">LA TORRE</div><span class="tag tag-abco">ABPE</span></div><div class="pc-name">"2x1 en La Torre" 2x1 en ABPE +2,500 productos <span class="badge-estimada">estimada mes</span></div><div class="pc-footer"><div class="pc-dates">26 feb–4 mar</div><div class="pc-disc">2x1</div></div><div class="pc-bar"><div class="pc-bar-fill est" style="width:70%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">LA TORRE</div><span class="tag tag-mix">Online</span></div><div class="pc-name">"2ndo a 99%" válido online en seleccionados (mes)</div><div class="pc-footer"><div class="pc-dates">Mes completo</div><div class="pc-disc">99% 2do art.</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:40%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">LA TORRE</div><span class="tag tag-lic">Vinos</span></div><div class="pc-name">"Viñiboros" 30% vinos</div><div class="pc-footer"><div class="pc-dates">6 feb–22 mar</div><div class="pc-disc">30%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:42%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">LA TORRE</div><span class="tag tag-mix">Tarjeta</span></div><div class="pc-name">10% con tarjeta Ficohsa (mes)</div><div class="pc-footer"><div class="pc-dates">Mes completo</div><div class="pc-disc">10%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:20%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">LA TORRE</div><span class="tag tag-abco">ABPE</span></div><div class="pc-name">Llena tu refri de carne 20% (carnes 12–18), "Aprovecha 2x, 3x, 5x, 6x" ABCOPE, "30% Online" compras online selec.</div><div class="pc-footer"><div class="pc-dates">28 feb</div><div class="pc-disc">20–30%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:45%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">ECONOSUPER</div><span class="tag tag-abco">ABPE</span></div><div class="pc-name">"2x1" 2x1 en ABPE <span class="badge-estimada">estimada mes</span></div><div class="pc-footer"><div class="pc-dates">26 feb–4 mar</div><div class="pc-disc">2x1</div></div><div class="pc-bar"><div class="pc-bar-fill est" style="width:60%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">SUMA</div><span class="tag tag-mix">Día del cariño</span></div><div class="pc-name">"Suma todo lo que necesitas para el día del cariño" 10% 2x peluches y confitería</div><div class="pc-footer"><div class="pc-dates">12–28 feb</div><div class="pc-disc">10%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:22%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">SUMA</div><span class="tag tag-abco">ABCOPE</span></div><div class="pc-name">"De todo para tu casa y negocio – Festival del taco" 2x ABCOPE</div><div class="pc-footer"><div class="pc-dates">2 feb–1 mar</div><div class="pc-disc">2x</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:50%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">SUMA</div><span class="tag tag-mix">Sandalias</span></div><div class="pc-name">"Más compras más ahorros" 10% 2x sandalias, inflables</div><div class="pc-footer"><div class="pc-dates">16 feb–31 mar</div><div class="pc-disc">10%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:20%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">SUMA</div><span class="tag tag-mix">Mercado</span></div><div class="pc-name">"Ofertas de mercado" 30% PE (sáb, dom del mes)</div><div class="pc-footer"><div class="pc-dates">Sáb y dom mes</div><div class="pc-disc">30%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:42%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">SUPER DEL BARRIO</div><span class="tag tag-est">Librería</span></div><div class="pc-name">"Llena la mochila" 50% en librería</div><div class="pc-footer"><div class="pc-dates">22–28 feb</div><div class="pc-disc">50%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:78%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">SUPER DEL BARRIO</div><span class="tag tag-abco">ABPE</span></div><div class="pc-name">"Llegó el Mega ahorrón – OFERTAS5%" 10% 2x en ABPE</div><div class="pc-footer"><div class="pc-dates">2 feb–1 mar</div><div class="pc-disc">10%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:22%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">SUPER DEL BARRIO</div><span class="tag tag-mix">Mercado</span></div><div class="pc-name">"Ofertas de mercado" 30% PE (sáb, dom del mes)</div><div class="pc-footer"><div class="pc-dates">Sáb y dom mes</div><div class="pc-disc">30%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:42%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">BODEGONA</div><span class="tag tag-abco">Cereales/Lác.</span></div><div class="pc-name">"OFERTA" 20% 2x en cereales, yogurt, té (agotar existencias)</div><div class="pc-footer"><div class="pc-dates">Hasta agotar</div><div class="pc-disc">20%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:30%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">PRICESMART</div><span class="tag tag-tec">AB + EL</span></div><div class="pc-name">"WOW de la semana" 10% AB y EL <span class="badge-estimada">sin especificar fin</span></div><div class="pc-footer"><div class="pc-dates">14 feb–?</div><div class="pc-disc">10%</div></div><div class="pc-bar"><div class="pc-bar-fill est" style="width:20%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">SUPER24</div><span class="tag tag-lic">Licores</span></div><div class="pc-name">"Segunda a mitad de precio" Licores (Martes y miércoles del mes)</div><div class="pc-footer"><div class="pc-dates">Mar y mié mes</div><div class="pc-disc">50% 2do</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:72%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">SUPER24</div><span class="tag tag-lic">Licores</span></div><div class="pc-name">"Jueves" Licores 2x1</div><div class="pc-footer"><div class="pc-dates">Jueves mes</div><div class="pc-disc">2x1</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:60%"></div></div></div>
+  </div>
+
+  <div class="sec-title">Especialistas GT – MG / Hogar / TEC</div>
+  <div class="promo-cards">
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">CEMACO</div><span class="tag tag-hog">Verano/Hogar</span></div><div class="pc-name">"Duerme mejor en verano" 35% piscinas, toallas, hogar, artículos de verano <span class="badge-estimada">sin especificar fin</span></div><div class="pc-footer"><div class="pc-dates">26 feb–?</div><div class="pc-disc">35%</div></div><div class="pc-bar"><div class="pc-bar-fill est" style="width:50%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">CEMACO</div><span class="tag tag-hog">Muebles ext.</span></div><div class="pc-name">"Muebles de exterior y terraza" 25% muebles exterior <span class="badge-estimada">sin especificar fin</span></div><div class="pc-footer"><div class="pc-dates">28 feb–?</div><div class="pc-disc">25%</div></div><div class="pc-bar"><div class="pc-bar-fill est" style="width:38%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">CEMACO</div><span class="tag tag-mg">Herramientas</span></div><div class="pc-name">"Herramientas para tus proyectos" 50% herramientas <span class="badge-estimada">sin especificar fin</span></div><div class="pc-footer"><div class="pc-dates">2 mar–?</div><div class="pc-disc high">50%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:78%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MAX GT</div><span class="tag tag-tec">TEC / EL</span></div><div class="pc-name">"Tecnología y Estilo al Mejor Precio" 45% TEC, EL</div><div class="pc-footer"><div class="pc-dates">21 feb–3 mar</div><div class="pc-disc high">45%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:65%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MAX GT</div><span class="tag tag-tec">Honor Week</span></div><div class="pc-name">"Liquidación Outlet MAX – Honor week" 45% TEC, EL</div><div class="pc-footer"><div class="pc-dates">21 feb–3 mar</div><div class="pc-disc high">45%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:65%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MAX GT</div><span class="tag tag-mix">Pantallas</span></div><div class="pc-name">"La Mejor Experiencia en Pantallas" 40% EL</div><div class="pc-footer"><div class="pc-dates">28 feb</div><div class="pc-disc">40%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:58%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MAX GT</div><span class="tag tag-mix">Fitness Online</span></div><div class="pc-name">"Verano FIT ONLINE" 11% proteína</div><div class="pc-footer"><div class="pc-dates">2–10 mar</div><div class="pc-disc">11%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-blue" style="width:22%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">MAX GT</div><span class="tag tag-tec">Sonido</span></div><div class="pc-name">"Conéctate al mejor sonido y siente la música" 20% sonido y tec</div><div class="pc-footer"><div class="pc-dates">2–8 mar</div><div class="pc-disc">20%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:30%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">ELEKTRA</div><span class="tag tag-tec">TVs</span></div><div class="pc-name">"Días RCA – Tienda oficial Pasión real" 35% TVs</div><div class="pc-footer"><div class="pc-dates">2 mar</div><div class="pc-disc">35%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:50%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">ELEKTRA</div><span class="tag tag-mg">MG / Motos</span></div><div class="pc-name">"Tienda oficial de los fanáticos" 25% MG, motocicletas</div><div class="pc-footer"><div class="pc-dates">2 mar</div><div class="pc-disc">25%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:38%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">ELEKTRA</div><span class="tag tag-mg">MG/EL</span></div><div class="pc-name">"Días ROJOS" 40% MG, TEC, EL <span class="badge-estimada">sin especificar fin</span></div><div class="pc-footer"><div class="pc-dates">27 feb–?</div><div class="pc-disc">40%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:58%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">SIMAN GT</div><span class="tag tag-mg">MG</span></div><div class="pc-name">"Tu mejor jugada" 40% en MG</div><div class="pc-footer"><div class="pc-dates">1 mar</div><div class="pc-disc">40%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:58%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">SIMAN GT</div><span class="tag tag-mix">Ropa Interior</span></div><div class="pc-name">"Muebles y Hogar – Festival de Ropa Interior" 15 meses sin intereses en muebles y hogar, 25% ropa interior</div><div class="pc-footer"><div class="pc-dates">16 feb–1 mar</div><div class="pc-disc">25%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:38%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">COCA COLA GT</div><span class="tag tag-beb">Bebidas</span></div><div class="pc-name">"Nostalgia" 25% El Coca Cola</div><div class="pc-footer"><div class="pc-dates">21 feb–3 mar</div><div class="pc-disc">25%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-beb" style="width:38%"></div></div></div>
+  </div>
+
+  <div class="insight yellow"><p>⭐ <strong>GT:</strong> La Torre GT domina ABPE con 2x1 en +2,500 productos (estimado mes completo). En MG, Max GT tiene la campaña más agresiva con 45% en TEC/EL en dos campañas simultáneas. Cemaco activo sin vigencia de cierre en 3 promos de hogar/herramientas.</p></div>
+</div>
+
+<!-- ████████████ SECCIÓN: SV / HN ████████████ -->
+<div id="tab-sv-hn" class="section">
+  <div class="country-hdr">
+    <div class="country-flag">🇸🇻🇭🇳</div>
+    <div>
+      <div class="country-title">El Salvador / Honduras</div>
+      <div style="font-size:.78rem;opacity:.75;font-weight:700;">28 Feb – 8 Mar 2026</div>
+    </div>
+    <div class="country-pills">
+      <div class="cpill cpill-total">18 promos</div>
+      <div class="cpill cpill-abco">ABPE activo</div>
+      <div class="cpill cpill-mg">Mundialista</div>
+    </div>
+  </div>
+
+  <div class="sec-title">Supermercados SV/HN – ABCO</div>
+  <div class="promo-cards">
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">SELECTOS SV</div><span class="tag tag-car">Carnes</span></div><div class="pc-name">"Los mejores cortes de carne" 20% en carne</div><div class="pc-footer"><div class="pc-dates">27 feb–1 mar · 6–8 mar est.</div><div class="pc-disc">20%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:30%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">SELECTOS SV</div><span class="tag tag-abco">ABPE</span></div><div class="pc-name">"Super ofertas – Mega Canasta del Ahorro" 25–40% ABPE</div><div class="pc-footer"><div class="pc-dates">27 feb–2 mar</div><div class="pc-disc high">40%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:58%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">SELECTOS SV</div><span class="tag tag-beb">Bebidas/Carnes</span></div><div class="pc-name">"Los ImPRECIOnantes – Super Look" 25% 4x en cervezas, carnes, embutidos, ABPE</div><div class="pc-footer"><div class="pc-dates">1–28 feb</div><div class="pc-disc">25%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:38%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">SELECTOS SV</div><span class="tag tag-car">Carnes</span></div><div class="pc-name">"Viernes de Celebración" 20% en carne</div><div class="pc-footer"><div class="pc-dates">27 feb–1 mar</div><div class="pc-disc">20%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:30%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">SELECTOS SV</div><span class="tag tag-abco">Miércoles</span></div><div class="pc-name">"Miércoles Super Frescos" 20% con Davivienda</div><div class="pc-footer"><div class="pc-dates">4 mar</div><div class="pc-disc">20%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:30%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">LA COLONIA HN</div><span class="tag tag-abco">ABCO</span></div><div class="pc-name">"Tus compras frescas" hasta 20% en PE</div><div class="pc-footer"><div class="pc-dates">23 feb–8 mar</div><div class="pc-disc">20%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:30%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">LA COLONIA HN</div><span class="tag tag-car">Carnes</span></div><div class="pc-name">"Busca los productos 5 estrellas" hasta 25%, 2do a 50% en ABCO</div><div class="pc-footer"><div class="pc-dates">20 feb–5 mar</div><div class="pc-disc">50% 2do</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:72%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">LA COLONIA HN</div><span class="tag tag-car">Carnes</span></div><div class="pc-name">"El arte de comer bien" Descuentos en carnes</div><div class="pc-footer"><div class="pc-dates">27 feb–5 mar</div><div class="pc-disc">Desc.</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:30%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">LA COLONIA HN</div><span class="tag tag-beb">Bebidas+Snacks</span></div><div class="pc-name">"Que este finde sea para compartir" 10% bebidas alcohólicas y snacks</div><div class="pc-footer"><div class="pc-dates">27 feb–5 mar</div><div class="pc-disc">10%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:20%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">LA COLONIA HN</div><span class="tag tag-abco">ABPE</span></div><div class="pc-name">"De vuelta a clases con súper ofertas" / "Especial de abarrotes" hasta 26% ABPE</div><div class="pc-footer"><div class="pc-dates">27 feb–5 mar</div><div class="pc-disc">26%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:38%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">LA COLONIA HN</div><span class="tag tag-abco">ABPE Mañana</span></div><div class="pc-name">"Inicia tu día lleno de energía" hasta 15% en ABPE</div><div class="pc-footer"><div class="pc-dates">27 feb–5 mar</div><div class="pc-disc">15%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:25%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">LA COLONIA HN</div><span class="tag tag-mix">Limpieza</span></div><div class="pc-name">"Haz brillar tu hogar todos los días" hasta 30% productos de limpieza</div><div class="pc-footer"><div class="pc-dates">27 feb–5 mar</div><div class="pc-disc">30%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:42%"></div></div></div>
+  </div>
+
+  <div class="sec-title">Especialistas SV/HN – MG / Hogar / TEC</div>
+  <div class="promo-cards">
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">LA CURACAO SV</div><span class="tag tag-mg">EL/MG/Hogar</span></div><div class="pc-name">"El pase mundialista" 40% MG, EL, Hogar +1 cuota gratis compras a crédito</div><div class="pc-footer"><div class="pc-dates">9 feb–15 abr</div><div class="pc-disc">40%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:58%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">LA CURACAO SV</div><span class="tag tag-hog">Lámparas</span></div><div class="pc-name">"Decorá tu hogar" hasta 35% en lámparas de techo</div><div class="pc-footer"><div class="pc-dates">13 feb–15 mar</div><div class="pc-disc">35%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:50%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">SIMAN SV</div><span class="tag tag-mg">MG</span></div><div class="pc-name">"Tu mejor jugada" 40% en MG</div><div class="pc-footer"><div class="pc-dates">1 mar</div><div class="pc-disc">40%</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:58%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">SIMAN SV</div><span class="tag tag-mix">Ropa Interior</span></div><div class="pc-name">"Festival de Ropa Interior" 25% en ropa interior</div><div class="pc-footer"><div class="pc-dates">16 feb–1 mar</div><div class="pc-disc">25%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:38%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">HONDUTEL / HN</div><span class="tag tag-tec">TEC Ejercicio</span></div><div class="pc-name">"Aplicados y en forma" Descuentos y sorteos en TEC, EL, máquinas de ejercicio</div><div class="pc-footer"><div class="pc-dates">16 ene–12 mar</div><div class="pc-disc">Desc.+Sorteo</div></div><div class="pc-bar"><div class="pc-bar-fill bar-blue" style="width:30%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">LA COLONIA HN</div><span class="tag tag-est2">Sorteo</span></div><div class="pc-name">"A Cartagena con amor" Sorteo 2 viajes a Cartagena para dos personas</div><div class="pc-footer"><div class="pc-dates">1–28 feb</div><div class="pc-disc">Sorteo</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:20%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">DIUNSA HN</div><span class="tag tag-mg">EL+TEC</span></div><div class="pc-name">Descuentos en EL, Línea blanca, TEC (hasta 4 mar)</div><div class="pc-footer"><div class="pc-dates">Hasta 4 mar</div><div class="pc-disc">Desc.</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:35%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">DIUNSA HN</div><span class="tag tag-mg">Maletines</span></div><div class="pc-name">"Liquidación total" EL, maletines (hasta 14 mar)</div><div class="pc-footer"><div class="pc-dates">Hasta 14 mar</div><div class="pc-disc">Liq.</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:30%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">DIUNSA HN</div><span class="tag tag-mg">Motos</span></div><div class="pc-name">"Siempre sí al ahorro de verano" motos, cuatrimotos, mototaxi (hasta 4 mar)</div><div class="pc-footer"><div class="pc-dates">Hasta 4 mar</div><div class="pc-disc">Desc.</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:35%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">DIUNSA HN</div><span class="tag tag-hog">Hogar</span></div><div class="pc-name">"Liquidación producto de hogar desde L19" Productos de hogar <span class="badge-estimada">sin especificar fin</span></div><div class="pc-footer"><div class="pc-dates">Sin vigencia definida</div><div class="pc-disc">desde L19</div></div><div class="pc-bar"><div class="pc-bar-fill est" style="width:28%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">DIUNSA HN</div><span class="tag tag-tec">PC/Gaming</span></div><div class="pc-name">"Dos días para ahorrar en grande" Descuentos en EL, MG, TEC (hasta 1 mar)</div><div class="pc-footer"><div class="pc-dates">Hasta 1 mar</div><div class="pc-disc">Desc.</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:35%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">LA CURACAO HN</div><span class="tag tag-tec">TEC/EL</span></div><div class="pc-name">"El pase mundialista" Desc. TV, EL, LB, Celulares, repuestos moto y auto, 10% desc. adicional</div><div class="pc-footer"><div class="pc-dates">23 feb–31 mar</div><div class="pc-disc">10% adic.</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:22%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">LA CURACAO HN</div><span class="tag tag-tec">Gaming</span></div><div class="pc-name">Computadoras gaming + Tablet gratis + Microsoft Office</div><div class="pc-footer"><div class="pc-dates">5 feb–1 mar</div><div class="pc-disc">Desc.+regalo</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:35%"></div></div></div>
+  </div>
+
+  <div class="insight warn"><p>⚠️ <strong>SV/HN:</strong> La Colonia HN activa 6 promociones ABCO simultáneas en la misma semana. La Curacao activa campaña Mundialista desde 9 feb hasta 15 abril (>60 días), la de mayor duración detectada en CAM. Diunsa HN tiene 4 promos MG activas simultáneamente.</p></div>
+</div>
+
+<!-- ████████████ SECCIÓN: NICARAGUA ████████████ -->
+<div id="tab-ni" class="section">
+  <div class="country-hdr">
+    <div class="country-flag">🇳🇮</div>
+    <div>
+      <div class="country-title">Nicaragua</div>
+      <div style="font-size:.78rem;opacity:.75;font-weight:700;">28 Feb – 8 Mar 2026</div>
+    </div>
+    <div class="country-pills">
+      <div class="cpill cpill-total">6 promos</div>
+      <div class="cpill cpill-abco">Menor actividad</div>
+      <div class="cpill cpill-mg">MG básico</div>
+    </div>
+  </div>
+
+  <div class="sec-title">Nicaragua – Todas las promociones detectadas</div>
+  <div class="promo-cards">
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">LA COLONIA NI</div><span class="tag tag-mix">Tarjeta</span></div><div class="pc-name">5% con tarjeta La Colonia BAC (todos los días, mes completo)</div><div class="pc-footer"><div class="pc-dates">Mes completo</div><div class="pc-disc">5%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:15%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">LA COLONIA NI</div><span class="tag tag-mix">Viernes</span></div><div class="pc-name">10% con tarjeta La Colonia BAC (viernes)</div><div class="pc-footer"><div class="pc-dates">Viernes 6 mar (y semanal)</div><div class="pc-disc">10%</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:20%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">SUPER EXPRESS</div><span class="tag tag-abco">ABCOPE</span></div><div class="pc-name">"Super Precio" descuentos especiales en ABCOPE y mascotas</div><div class="pc-footer"><div class="pc-dates">2 ene–2 mar</div><div class="pc-disc">Desc.</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:30%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">EL GALLO MÁS GALLO</div><span class="tag tag-mg">MG/EL/TEC</span></div><div class="pc-name">"Credigallo al instante" descuento + crédito en MG, EL, TEC</div><div class="pc-footer"><div class="pc-dates">Hasta 3 mar</div><div class="pc-disc">Desc.+Créd</div></div><div class="pc-bar"><div class="pc-bar-fill bar-mg" style="width:30%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">EL GALLO MÁS GALLO</div><span class="tag tag-mix">E-comm</span></div><div class="pc-name">"Envío gratis" primera compra online</div><div class="pc-footer"><div class="pc-dates">Hasta 3 mar</div><div class="pc-disc">Envío gratis</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:15%"></div></div></div>
+    <div class="pc"><div class="pc-header"><div class="pc-retailer">AHORRA MÁS</div><span class="tag tag-abco">PE / Mix</span></div><div class="pc-name">"Ahorratón" Descuentos en PE, 2x (Se actualiza cada semana)</div><div class="pc-footer"><div class="pc-dates">Mes completo (semanal)</div><div class="pc-disc">2x / Desc.</div></div><div class="pc-bar"><div class="pc-bar-fill" style="width:40%"></div></div></div>
+  </div>
+  <div class="insight green"><p>📌 <strong>NI:</strong> Mercado con menor actividad promocional detectada (6 promos). La Colonia y Ahorra Más cubren ABCO y MG con mecánicas de tarjeta y rotación semanal. Oportunidad para Walmart de diferenciarse en el mercado nicaragüense.</p></div>
+</div>
+
+<!-- ████████████ SECCIÓN: LÍDERES ████████████ -->
+<div id="tab-lideres" class="section">
+  <div class="sec-title">Marca Líder por País – Análisis Competitivo</div>
+
+  <div class="leader-grid">
+    <div class="leader-card">
+      <div class="leader-ctry">🇨🇷 Costa Rica</div>
+      <div class="leader-name">MEGASUPER</div>
+      <div class="leader-reason">Mayor frecuencia de activación: cubre los 9 días del período con mecánicas distintas cada día. Combina 50%, 2x1, 3x2, 4x3, online 20%, y días especiales (lunes–martes, viernes carnicero). Líder indiscutible en ABCO.</div>
+      <div class="leader-tags"><span class="tag tag-abco">ABCO diario</span><span class="tag tag-car">Carnes</span><span class="tag tag-fv">F&V</span><span class="tag tag-mix">Online</span></div>
+    </div>
+    <div class="leader-card">
+      <div class="leader-ctry">🇨🇷 Costa Rica – MG</div>
+      <div class="leader-name">GOLLO</div>
+      <div class="leader-reason">Descuento máximo de la región: 75% en EL/MG/TEC. Campaña de Aniversario 2–5 mar con hasta 70% en más de 100 mil artículos. Múltiples campañas simultáneas (motos, muebles, Telstar, TVs).</div>
+      <div class="leader-tags"><span class="tag tag-mg">MG 75%</span><span class="tag tag-tec">TEC</span><span class="tag tag-hog">Muebles</span></div>
+    </div>
+    <div class="leader-card">
+      <div class="leader-ctry">🇬🇹 Guatemala</div>
+      <div class="leader-name">LA TORRE GT</div>
+      <div class="leader-reason">2x1 en más de 2,500 productos ABPE, estimado para el mes completo. Además mantiene 2ndo a 99% online, 30% vinos, 10% tarjeta Ficohsa y activaciones especiales del 28 feb con combos de ahorro.</div>
+      <div class="leader-tags"><span class="tag tag-abco">2x1 masivo</span><span class="tag tag-mix">Online</span><span class="tag tag-lic">Vinos</span></div>
+    </div>
+    <div class="leader-card">
+      <div class="leader-ctry">🇬🇹 Guatemala – MG</div>
+      <div class="leader-name">MAX GT</div>
+      <div class="leader-reason">Dos campañas simultáneas de 45% en TEC/EL (Tecnología+Estilo y Honor Week). Adicionalmente activa EL pantallas 40%, sonido 20% y Verano FIT Online 11%. Mayor número de frentes en MG/TEC de Guatemala.</div>
+      <div class="leader-tags"><span class="tag tag-tec">TEC 45%</span><span class="tag tag-mg">EL</span><span class="tag tag-mix">Online</span></div>
+    </div>
+    <div class="leader-card">
+      <div class="leader-ctry">🇸🇻🇭🇳 SV / Honduras</div>
+      <div class="leader-name">LA COLONIA HN</div>
+      <div class="leader-reason">6 promociones ABCO activas simultáneamente en la semana del 27 feb–5 mar, cubriendo carnes, bebidas, limpieza, abarrotes y productos energéticos. La mayor densidad de activaciones ABCO en SV/HN.</div>
+      <div class="leader-tags"><span class="tag tag-abco">6 frentes</span><span class="tag tag-car">Carnes</span><span class="tag tag-mix">Limpieza</span></div>
+    </div>
+    <div class="leader-card">
+      <div class="leader-ctry">🇸🇻 El Salvador – MG</div>
+      <div class="leader-name">LA CURACAO SV</div>
+      <div class="leader-reason">Campaña Mundialista activa desde 9 feb hasta 15 abr (>65 días), la de mayor duración en toda la región CAM. 40% MG/EL/Hogar + 1 cuota gratis en crédito + descuento adicional en lámparas de techo.</div>
+      <div class="leader-tags"><span class="tag tag-mg">Mundial 65d</span><span class="tag tag-hog">Hogar</span><span class="tag tag-mg">+1 cuota</span></div>
+    </div>
+    <div class="leader-card">
+      <div class="leader-ctry">🇳🇮 Nicaragua</div>
+      <div class="leader-name">AHORRA MÁS</div>
+      <div class="leader-reason">Mayor alcance en NI con "Ahorratón" de actualización semanal en PE y 2x, más 10% tarjeta BAC viernes. Cubre tanto ABCO como MG en un mercado con baja actividad competitiva.</div>
+      <div class="leader-tags"><span class="tag tag-abco">Semanal 2x</span><span class="tag tag-mix">PE</span><span class="tag tag-mix">Tarjeta</span></div>
+    </div>
+  </div>
+
+  <div class="sec-title mt16">Comparativo Intensidad Competitiva por País</div>
+  <div class="two-col">
+    <div class="chart-box">
+      <div class="chart-title"><div class="dot dot-yellow"></div> Descuento máximo detectado por país</div>
+      <div class="bar-row"><div class="bar-label">🇨🇷 Costa Rica</div><div class="bar-track"><div class="bar-fill bar-cr" style="width:95%"><span>75% – Gollo</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">🇬🇹 Guatemala</div><div class="bar-track"><div class="bar-fill bar-gt" style="width:65%"><span>50% – Cemaco</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">🇸🇻🇭🇳 SV/HN</div><div class="bar-track"><div class="bar-fill bar-sv" style="width:55%"><span>40% – La Curacao</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">🇳🇮 Nicaragua</div><div class="bar-track"><div class="bar-fill bar-ni" style="width:18%"><span>10% + 2x</span></div></div></div>
+    </div>
+    <div class="chart-box">
+      <div class="chart-title"><div class="dot dot-blue"></div> Cantidad de retailers activos por país</div>
+      <div class="bar-row"><div class="bar-label">🇨🇷 Costa Rica</div><div class="bar-track"><div class="bar-fill bar-cr" style="width:90%"><span>9 retailers (Megasuper, AM, Peri, Max, Price, Gollo, El Rey, PM, Monge)</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">🇬🇹 Guatemala</div><div class="bar-track"><div class="bar-fill bar-gt" style="width:80%"><span>8 retailers (LaTorre, Econo, Suma, S.Barrio, Bodegona, Price, Cemaco, Max, Elektra, Siman)</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">🇸🇻🇭🇳 SV/HN</div><div class="bar-track"><div class="bar-fill bar-sv" style="width:58%"><span>6 retailers activos</span></div></div></div>
+      <div class="bar-row"><div class="bar-label">🇳🇮 Nicaragua</div><div class="bar-track"><div class="bar-fill bar-ni" style="width:28%"><span>3 retailers</span></div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ████████████ SECCIÓN: TABLA COMPLETA ████████████ -->
+<div id="tab-full" class="section">
+  <div class="sec-title">Tabla Completa – Todas las Promociones CAM</div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>País</th>
+          <th>Retailer</th>
+          <th>Segmento</th>
+          <th>Categoría</th>
+          <th>Nombre / Descripción Promo</th>
+          <th>Vigencia</th>
+          <th>Desc. / Mec.</th>
+          <th>Estado</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- COSTA RICA -->
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Megasuper</td><td><span class="tag tag-abco">ABCO</span></td><td>Carnes / F&V / ABPE</td><td class="td-promo">"Sábado de doble ahorro" – 50%, 2x1 carnes, F&V, ABPE</td><td class="td-dates">28 feb · 7 mar</td><td class="td-disc high">50%</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Megasuper</td><td><span class="tag tag-abco">ABCO</span></td><td>ABPE / Carnes / F&V</td><td class="td-promo">"Domingo de buen vivir" – 50%, 3x2, 4x3</td><td class="td-dates">1 mar · 8 mar</td><td class="td-disc high">50% / 4x3</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Megasuper</td><td><span class="tag tag-abco">ABCO</span></td><td>ABCOPE / Bebés / Carnes</td><td class="td-promo">"Arranca la semana" – 2x, 3x ABCOPE, artículos bebés, 60% carnes</td><td class="td-dates">2 mar</td><td class="td-disc high">60%</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Megasuper</td><td><span class="tag tag-fv">F&V</span></td><td>F&V / ABPE</td><td class="td-promo">"Solo por Lunes y Martes" – 3x2, hasta 40% F&V, ABPE</td><td class="td-dates">2–3 mar</td><td class="td-disc">40%</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Megasuper</td><td><span class="tag tag-abco">ABCO</span></td><td>Online</td><td class="td-promo">"Tus compras en línea" – 20% descuento online</td><td class="td-dates">2–4 mar</td><td class="td-disc">20%</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Megasuper</td><td><span class="tag tag-abco">ABCO</span></td><td>ABPE</td><td class="td-promo">"Miércoles" – 4x3, 25% ABPE</td><td class="td-dates">4 mar</td><td class="td-disc">25% / 4x3</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Megasuper</td><td><span class="tag tag-fv">F&V</span></td><td>F&V</td><td class="td-promo">2x1 cebolla, manga, lechuga, 40% papa, manzana, yuca</td><td class="td-dates">4 mar</td><td class="td-disc">40% / 2x1</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Megasuper</td><td><span class="tag tag-est2">Fidelidad</span></td><td>Puntos / Tablet</td><td class="td-promo">"Entrada a clases" – 350 tablets al acumular 75,000 pts + 75,000 col.</td><td class="td-dates">4–6 mar</td><td class="td-disc">Puntos</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Megasuper</td><td><span class="tag tag-abco">ABCO</span></td><td>ABPE</td><td class="td-promo">"Tradición y frescura" – 50%, 2x, 3x2 ABPE</td><td class="td-dates">5 mar</td><td class="td-disc high">50%</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Megasuper</td><td><span class="tag tag-car">Carnes</span></td><td>Carnes / ABCOPE</td><td class="td-promo">"Al fin viernes" 2x1–20% ABCOPE / "Viernes Mega Carnicero" 50% carnes</td><td class="td-dates">6 mar</td><td class="td-disc high">50%</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Megasuper</td><td><span class="tag tag-fv">F&V</span></td><td>F&V</td><td class="td-promo">"A precio de finca" – Descuentos F&V</td><td class="td-dates">6 mar</td><td class="td-disc">Desc.</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">AutoMercado</td><td><span class="tag tag-mix">Mix</span></td><td>Limpieza</td><td class="td-promo">"Promos Irresistibles" limpieza 30%</td><td class="td-dates">28 feb–8 mar</td><td class="td-disc">30%</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">AutoMercado</td><td><span class="tag tag-est2">Sorteo</span></td><td>Festival</td><td class="td-promo">"Te llevan al festival PIC-NIC" – sorteo 4 entradas dobles</td><td class="td-dates">23 feb–9 mar</td><td class="td-disc">Sorteo</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">AutoMercado</td><td><span class="tag tag-mix">Mix</span></td><td>Postres</td><td class="td-promo">"Días deleite" – Descuento en postres</td><td class="td-dates">28 feb · 7 mar</td><td class="td-disc">Desc.</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">AutoMercado</td><td><span class="tag tag-mix">ABPE</span></td><td>ABPE verano</td><td class="td-promo">"Momentos que saben a verano" – Descuento ABPE</td><td class="td-dates">2–3 mar</td><td class="td-disc">Desc.</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">AutoMercado</td><td><span class="tag tag-fv">F&V</span></td><td>F&V / Bebidas</td><td class="td-promo">"Día de campo" – 40% F&V, bebidas</td><td class="td-dates">4 mar</td><td class="td-disc">40%</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">AutoMercado</td><td><span class="tag tag-mix">Quesos</span></td><td>Quesos</td><td class="td-promo">"Tour del queso" – 30% en quesos</td><td class="td-dates">5 mar</td><td class="td-disc">30%</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Peri</td><td><span class="tag tag-abco">ABCO</span></td><td>Carne+ABPE+F&V</td><td class="td-promo">"Todo suma" – Desc. carne, ABPE, bebidas, F&V</td><td class="td-dates">17 feb–1 mar</td><td class="td-disc">Desc.</td><td>⏳ Terminando</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Peri</td><td><span class="tag tag-car">Carnes</span></td><td>Carnes / Mariscos</td><td class="td-promo">"Aquí inicia el verano" – Desc. carnes y mariscos</td><td class="td-dates">2–8 mar</td><td class="td-disc">Desc.</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Max Bodega</td><td><span class="tag tag-fv">F&V</span></td><td>F&V / Carnes</td><td class="td-promo">"Siempre fresco" – F&V + carnes (semanal)</td><td class="td-dates">Semanal</td><td class="td-disc">Desc.</td><td><span class="badge-estimada">Estimada</span></td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Max Bodega</td><td><span class="tag tag-est">Escolar</span></td><td>Escolar / ABPE</td><td class="td-promo">"Todo y más" – Desc. escolar y ABPE</td><td class="td-dates">14 ene–15 mar</td><td class="td-disc">Desc.</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">PriceSmart</td><td><span class="tag tag-tec">AB+EL</span></td><td>AB + EL</td><td class="td-promo">"WOW de la semana edición verano" – 10% AB y EL</td><td class="td-dates">26 feb–sin especif.</td><td class="td-disc">10%</td><td><span class="badge-estimada">Estimada</span></td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Gollo</td><td><span class="tag tag-mg">MG</span></td><td>Motos / MG / TEC</td><td class="td-promo">"Sí a todo" – Motos, accesorios, MG, EL, TEC</td><td class="td-dates">20 feb–3 mar</td><td class="td-disc">Desc.</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Gollo</td><td><span class="tag tag-mg">MG</span></td><td>TVs / MG</td><td class="td-promo">"Todo para las fiebres mundialistas" – 50% TVs, 30% MG</td><td class="td-dates">2 mar</td><td class="td-disc high">50%</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Gollo</td><td><span class="tag tag-hog">Hogar</span></td><td>Muebles / Colchones</td><td class="td-promo">"Gran feria de muebles y colchones" City Mall</td><td class="td-dates">26 feb–1 mar</td><td class="td-disc">Desc.</td><td>⏳ Terminando</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Gollo</td><td><span class="tag tag-mg">MG</span></td><td>MG / EL / Hogar</td><td class="td-promo">"Hasta 50% artículos seleccionados" – MG, EL, Hogar</td><td class="td-dates">27 feb–2 mar</td><td class="td-disc high">50%</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Gollo</td><td><span class="tag tag-mg">MG</span></td><td>EL / MG / TEC</td><td class="td-promo">"Precios Irrepetibles" – hasta 75% EL, MG, TEC</td><td class="td-dates">23 feb–1 mar</td><td class="td-disc high">75%</td><td>⏳ Terminando</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Gollo</td><td><span class="tag tag-mg">MG Aniversario</span></td><td>+100K artículos</td><td class="td-promo">"Precios de aniversario" – hasta 70% en +100 mil artículos</td><td class="td-dates">2–5 mar</td><td class="td-disc high">70%</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Gollo</td><td><span class="tag tag-mg">MG</span></td><td>Motos</td><td class="td-promo">"Expo Moto" – Desc. motocicletas</td><td class="td-dates">13 feb–1 mar</td><td class="td-disc">Desc.</td><td>⏳ Terminando</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Gollo</td><td><span class="tag tag-tec">TEC</span></td><td>Telstar</td><td class="td-promo">"Resolvé con Telstar" – Desc. Telstar</td><td class="td-dates">28 feb</td><td class="td-disc">Desc.</td><td>⏳ Terminando</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">El Rey CR</td><td><span class="tag tag-mg">MG</span></td><td>Artículos selec.</td><td class="td-promo">"El rey del ahorro" – hasta 60% artículos seleccionados</td><td class="td-dates">27 feb–5 abr</td><td class="td-disc high">60%</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">El Rey CR</td><td><span class="tag tag-mix">Verano</span></td><td>Mix verano</td><td class="td-promo">"Que empieza la diversión" – 30% verano</td><td class="td-dates">31 mar</td><td class="td-disc">30%</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">El Rey CR</td><td><span class="tag tag-hog">Hogar</span></td><td>Muebles E-comm</td><td class="td-promo">"Muebles" – 20% ecommerce</td><td class="td-dates">1 feb–30 abr</td><td class="td-disc">20%</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">El Rey CR</td><td><span class="tag tag-est2">Sorteo</span></td><td>Electrodomésticos</td><td class="td-promo">Sorteo licuadora y horno Black + Decker</td><td class="td-dates">16 feb–16 mar</td><td class="td-disc">Sorteo</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Pequeño Mundo</td><td><span class="tag tag-abco">ABCO</span></td><td>ABPE / Acces / Muebles</td><td class="td-promo">10% ABPE, accesorios, muebles, organizadores (15 días)</td><td class="td-dates">~28 feb–14 mar</td><td class="td-disc">10%</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Monge</td><td><span class="tag tag-mix">Online</span></td><td>Online</td><td class="td-promo">"5% descuento en tu primera compra" – Online</td><td class="td-dates">Hasta 31 mar</td><td class="td-disc">5%</td><td>✅ Activo</td></tr>
+        <tr><td>🇨🇷 CR</td><td class="td-retailer">Monge</td><td><span class="tag tag-est2">Sorteo</span></td><td>Productos ninja</td><td class="td-promo">"Sorteo de aniversario" – Productos ninja</td><td class="td-dates">Hasta 1 abr</td><td class="td-disc">Sorteo</td><td>✅ Activo</td></tr>
+        <!-- GUATEMALA -->
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">La Torre</td><td><span class="tag tag-abco">ABCO</span></td><td>ABPE +2,500 prods</td><td class="td-promo">"2x1 en La Torre" – 2x1 ABPE +2,500 productos</td><td class="td-dates">26 feb–4 mar</td><td class="td-disc">2x1</td><td><span class="badge-estimada">Estimada mes</span></td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">La Torre</td><td><span class="tag tag-mix">Online</span></td><td>Online selec.</td><td class="td-promo">"2ndo a 99%" – válido online en seleccionados</td><td class="td-dates">Mes completo</td><td class="td-disc">99% 2do</td><td>✅ Activo</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">La Torre</td><td><span class="tag tag-lic">Vinos</span></td><td>Vinos</td><td class="td-promo">"Viñiboros" – 30% vinos</td><td class="td-dates">6 feb–22 mar</td><td class="td-disc">30%</td><td>✅ Activo</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">La Torre</td><td><span class="tag tag-mix">Tarjeta</span></td><td>Tarjeta Ficohsa</td><td class="td-promo">10% con tarjeta Ficohsa</td><td class="td-dates">Mes</td><td class="td-disc">10%</td><td>✅ Activo</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">La Torre</td><td><span class="tag tag-abco">ABCO</span></td><td>Carnes / ABCOPE / Online</td><td class="td-promo">Llena tu refri 20% carnes, 2x–6x ABCOPE, 30% online selec.</td><td class="td-dates">28 feb</td><td class="td-disc">20–30%</td><td>✅ Activo</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">EconoSuper</td><td><span class="tag tag-abco">ABCO</span></td><td>ABPE</td><td class="td-promo">"2x1" – 2x1 en ABPE</td><td class="td-dates">26 feb–4 mar</td><td class="td-disc">2x1</td><td><span class="badge-estimada">Estimada mes</span></td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Suma GT</td><td><span class="tag tag-mix">Confitería</span></td><td>Peluches / Confitería</td><td class="td-promo">"Día del cariño" – 10% 2x peluches y confitería</td><td class="td-dates">12–28 feb</td><td class="td-disc">10%</td><td>⏳ Terminando</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Suma GT</td><td><span class="tag tag-abco">ABCO</span></td><td>ABCOPE</td><td class="td-promo">"Festival del taco" – 2x ABCOPE</td><td class="td-dates">2 feb–1 mar</td><td class="td-disc">2x</td><td>⏳ Terminando</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Suma GT</td><td><span class="tag tag-mix">Verano</span></td><td>Sandalias / Inflables</td><td class="td-promo">"Más compras más ahorros" – 10% 2x sandalias, inflables</td><td class="td-dates">16 feb–31 mar</td><td class="td-disc">10%</td><td>✅ Activo</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Suma GT</td><td><span class="tag tag-mix">Mercado</span></td><td>PE sáb-dom</td><td class="td-promo">"Ofertas de mercado" – 30% PE (sáb y dom del mes)</td><td class="td-dates">Sáb/dom mes</td><td class="td-disc">30%</td><td>✅ Activo</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Super del Barrio</td><td><span class="tag tag-est">Librería</span></td><td>Escolar</td><td class="td-promo">"Llena la mochila" – 50% en librería</td><td class="td-dates">22–28 feb</td><td class="td-disc high">50%</td><td>⏳ Terminando</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Super del Barrio</td><td><span class="tag tag-abco">ABCO</span></td><td>ABPE</td><td class="td-promo">"Mega ahorrón – OFERTAS5%" – 10% 2x ABPE</td><td class="td-dates">2 feb–1 mar</td><td class="td-disc">10%</td><td>⏳ Terminando</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Super del Barrio</td><td><span class="tag tag-mix">Mercado</span></td><td>PE sáb-dom</td><td class="td-promo">"Ofertas de mercado" – 30% PE (sáb y dom)</td><td class="td-dates">Sáb/dom mes</td><td class="td-disc">30%</td><td>✅ Activo</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Bodegona</td><td><span class="tag tag-abco">ABCO</span></td><td>Cereales / Lácteos</td><td class="td-promo">"OFERTA" – 20% 2x cereales, yogurt, té (agotar existencias)</td><td class="td-dates">Hasta agotar</td><td class="td-disc">20%</td><td><span class="badge-estimada">Estimada</span></td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">PriceSmart GT</td><td><span class="tag tag-tec">AB+EL</span></td><td>AB + EL</td><td class="td-promo">"WOW de la semana" – 10% AB y EL</td><td class="td-dates">14 feb–sin especif.</td><td class="td-disc">10%</td><td><span class="badge-estimada">Estimada</span></td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Super24</td><td><span class="tag tag-lic">Licores</span></td><td>Licores</td><td class="td-promo">"Segunda a mitad de precio" – Licores (mar y mié del mes)</td><td class="td-dates">Mar y mié mes</td><td class="td-disc">50% 2do</td><td>✅ Activo</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Super24</td><td><span class="tag tag-lic">Licores</span></td><td>Licores</td><td class="td-promo">"Jueves" – Licores 2x1</td><td class="td-dates">Jueves mes</td><td class="td-disc">2x1</td><td>✅ Activo</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Cemaco</td><td><span class="tag tag-hog">Hogar</span></td><td>Hogar verano</td><td class="td-promo">"Duerme mejor en verano" – 35% piscinas, toallas, artículos de verano</td><td class="td-dates">26 feb–sin especif.</td><td class="td-disc">35%</td><td><span class="badge-estimada">Sin cierre</span></td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Cemaco</td><td><span class="tag tag-hog">Hogar</span></td><td>Muebles exterior</td><td class="td-promo">"Muebles de exterior y terraza" – 25% muebles exterior</td><td class="td-dates">28 feb–sin especif.</td><td class="td-disc">25%</td><td><span class="badge-estimada">Sin cierre</span></td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Cemaco</td><td><span class="tag tag-mg">MG</span></td><td>Herramientas</td><td class="td-promo">"Herramientas para tus proyectos" – 50% herramientas</td><td class="td-dates">2 mar–sin especif.</td><td class="td-disc high">50%</td><td><span class="badge-estimada">Sin cierre</span></td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Max GT</td><td><span class="tag tag-tec">TEC</span></td><td>TEC / EL</td><td class="td-promo">"Tecnología y Estilo al Mejor Precio" – 45% TEC, EL</td><td class="td-dates">21 feb–3 mar</td><td class="td-disc high">45%</td><td>✅ Activo</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Max GT</td><td><span class="tag tag-tec">TEC</span></td><td>TEC / EL – Honor</td><td class="td-promo">"Liquidación Outlet MAX – Honor week" – 45% TEC, EL</td><td class="td-dates">21 feb–3 mar</td><td class="td-disc high">45%</td><td>✅ Activo</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Max GT</td><td><span class="tag tag-tec">EL</span></td><td>Pantallas</td><td class="td-promo">"La Mejor Experiencia en Pantallas" – 40% EL</td><td class="td-dates">28 feb</td><td class="td-disc">40%</td><td>✅ Activo</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Max GT</td><td><span class="tag tag-mix">Fitness</span></td><td>Proteína online</td><td class="td-promo">"Verano FIT ONLINE" – 11% proteína</td><td class="td-dates">2–10 mar</td><td class="td-disc">11%</td><td>✅ Activo</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Max GT</td><td><span class="tag tag-tec">TEC</span></td><td>Sonido</td><td class="td-promo">"Conéctate al mejor sonido" – 20% sonido y tec</td><td class="td-dates">2–8 mar</td><td class="td-disc">20%</td><td>✅ Activo</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Elektra GT</td><td><span class="tag tag-tec">TEC</span></td><td>TVs</td><td class="td-promo">"Días RCA – Pasión real" – 35% TVs</td><td class="td-dates">2 mar</td><td class="td-disc">35%</td><td>✅ Activo</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Elektra GT</td><td><span class="tag tag-mg">MG</span></td><td>MG / Motos</td><td class="td-promo">"Tienda de los fanáticos" – 25% MG, motos</td><td class="td-dates">2 mar</td><td class="td-disc">25%</td><td>✅ Activo</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Elektra GT</td><td><span class="tag tag-mg">MG</span></td><td>MG / EL</td><td class="td-promo">"Días ROJOS" – 40% MG, TEC, EL</td><td class="td-dates">27 feb–sin especif.</td><td class="td-disc">40%</td><td><span class="badge-estimada">Sin cierre</span></td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Siman GT</td><td><span class="tag tag-mg">MG</span></td><td>MG</td><td class="td-promo">"Tu mejor jugada" – 40% MG</td><td class="td-dates">1 mar</td><td class="td-disc">40%</td><td>✅ Activo</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Siman GT</td><td><span class="tag tag-mix">Ropa / Muebles</span></td><td>Ropa interior / Muebles</td><td class="td-promo">"Festival Ropa Interior" – 25% ropa int., 15 MSI muebles</td><td class="td-dates">16 feb–1 mar</td><td class="td-disc">25%</td><td>⏳ Terminando</td></tr>
+        <tr><td>🇬🇹 GT</td><td class="td-retailer">Coca Cola GT</td><td><span class="tag tag-beb">Bebidas</span></td><td>Bebidas CSD</td><td class="td-promo">"Nostalgia" – 25% El Coca Cola</td><td class="td-dates">21 feb–3 mar</td><td class="td-disc">25%</td><td>✅ Activo</td></tr>
+        <!-- SV / HN -->
+        <tr><td>🇸🇻 SV</td><td class="td-retailer">Selectos SV</td><td><span class="tag tag-car">Carnes</span></td><td>Carne</td><td class="td-promo">"Los mejores cortes de carne" – 20% carne</td><td class="td-dates">27 feb–1 mar · 6–8 mar</td><td class="td-disc">20%</td><td>✅ Activo</td></tr>
+        <tr><td>🇸🇻 SV</td><td class="td-retailer">Selectos SV</td><td><span class="tag tag-abco">ABCO</span></td><td>ABPE</td><td class="td-promo">"Mega Canasta del Ahorro" – 25–40% ABPE</td><td class="td-dates">27 feb–2 mar</td><td class="td-disc high">40%</td><td>✅ Activo</td></tr>
+        <tr><td>🇸🇻 SV</td><td class="td-retailer">Selectos SV</td><td><span class="tag tag-beb">Bebidas</span></td><td>Cervezas / Carnes / ABPE</td><td class="td-promo">"Los ImPRECIOnantes" – 25% 4x cervezas, carnes, embutidos, ABPE</td><td class="td-dates">1–28 feb</td><td class="td-disc">25%</td><td>⏳ Terminando</td></tr>
+        <tr><td>🇸🇻 SV</td><td class="td-retailer">Selectos SV</td><td><span class="tag tag-car">Carnes</span></td><td>Carne</td><td class="td-promo">"Viernes de Celebración" – 20% en carne</td><td class="td-dates">27 feb–1 mar</td><td class="td-disc">20%</td><td>✅ Activo</td></tr>
+        <tr><td>🇸🇻 SV</td><td class="td-retailer">Selectos SV</td><td><span class="tag tag-abco">ABCO</span></td><td>Frescos Davivienda</td><td class="td-promo">"Miércoles Super Frescos" – 20% con Davivienda</td><td class="td-dates">4 mar</td><td class="td-disc">20%</td><td>✅ Activo</td></tr>
+        <tr><td>🇸🇻 SV</td><td class="td-retailer">La Curacao SV</td><td><span class="tag tag-mg">MG</span></td><td>EL / MG / Hogar</td><td class="td-promo">"El pase mundialista" – 40% EL, MG, Hogar + 1 cuota gratis crédito</td><td class="td-dates">9 feb–15 abr</td><td class="td-disc">40%</td><td>✅ Activo largo</td></tr>
+        <tr><td>🇸🇻 SV</td><td class="td-retailer">La Curacao SV</td><td><span class="tag tag-hog">Hogar</span></td><td>Lámparas de techo</td><td class="td-promo">"Decorá tu hogar" – hasta 35% lámparas de techo</td><td class="td-dates">13 feb–15 mar</td><td class="td-disc">35%</td><td>✅ Activo</td></tr>
+        <tr><td>🇸🇻 SV</td><td class="td-retailer">Siman SV</td><td><span class="tag tag-mg">MG</span></td><td>MG</td><td class="td-promo">"Tu mejor jugada" – 40% MG</td><td class="td-dates">1 mar</td><td class="td-disc">40%</td><td>✅ Activo</td></tr>
+        <tr><td>🇸🇻 SV</td><td class="td-retailer">Siman SV</td><td><span class="tag tag-mix">Ropa</span></td><td>Ropa Interior</td><td class="td-promo">"Festival de Ropa Interior" – 25% ropa interior</td><td class="td-dates">16 feb–1 mar</td><td class="td-disc">25%</td><td>⏳ Terminando</td></tr>
+        <tr><td>🇭🇳 HN</td><td class="td-retailer">La Colonia HN</td><td><span class="tag tag-abco">ABCO</span></td><td>PE</td><td class="td-promo">"Tus compras frescas" – hasta 20% PE</td><td class="td-dates">23 feb–8 mar</td><td class="td-disc">20%</td><td>✅ Activo</td></tr>
+        <tr><td>🇭🇳 HN</td><td class="td-retailer">La Colonia HN</td><td><span class="tag tag-car">Carnes</span></td><td>ABCO / Carnes</td><td class="td-promo">"5 estrellas" – hasta 25%, 2do a 50% ABCO</td><td class="td-dates">20 feb–5 mar</td><td class="td-disc high">50% 2do</td><td>✅ Activo</td></tr>
+        <tr><td>🇭🇳 HN</td><td class="td-retailer">La Colonia HN</td><td><span class="tag tag-car">Carnes</span></td><td>Carnes</td><td class="td-promo">"El arte de comer bien" – Desc. carnes</td><td class="td-dates">27 feb–5 mar</td><td class="td-disc">Desc.</td><td>✅ Activo</td></tr>
+        <tr><td>🇭🇳 HN</td><td class="td-retailer">La Colonia HN</td><td><span class="tag tag-beb">Bebidas</span></td><td>Bebidas alcohólicas / snacks</td><td class="td-promo">"Finde para compartir" – 10% bebidas alc. y snacks</td><td class="td-dates">27 feb–5 mar</td><td class="td-disc">10%</td><td>✅ Activo</td></tr>
+        <tr><td>🇭🇳 HN</td><td class="td-retailer">La Colonia HN</td><td><span class="tag tag-abco">ABCO</span></td><td>ABPE</td><td class="td-promo">"Especial de abarrotes" / "De vuelta a clases" – hasta 26% ABPE</td><td class="td-dates">27 feb–5 mar</td><td class="td-disc">26%</td><td>✅ Activo</td></tr>
+        <tr><td>🇭🇳 HN</td><td class="td-retailer">La Colonia HN</td><td><span class="tag tag-abco">ABCO</span></td><td>ABPE mañana</td><td class="td-promo">"Inicia tu día" – hasta 15% ABPE</td><td class="td-dates">27 feb–5 mar</td><td class="td-disc">15%</td><td>✅ Activo</td></tr>
+        <tr><td>🇭🇳 HN</td><td class="td-retailer">La Colonia HN</td><td><span class="tag tag-mix">Limpieza</span></td><td>Limpieza</td><td class="td-promo">"Haz brillar tu hogar" – hasta 30% limpieza</td><td class="td-dates">27 feb–5 mar</td><td class="td-disc">30%</td><td>✅ Activo</td></tr>
+        <tr><td>🇭🇳 HN</td><td class="td-retailer">La Colonia HN</td><td><span class="tag tag-est2">Sorteo</span></td><td>Viajes</td><td class="td-promo">"A Cartagena con amor" – Sorteo 2 viajes para dos</td><td class="td-dates">1–28 feb</td><td class="td-disc">Sorteo</td><td>⏳ Terminando</td></tr>
+        <tr><td>🇭🇳 HN</td><td class="td-retailer">Hondutel HN</td><td><span class="tag tag-tec">TEC</span></td><td>TEC / EL / Ejercicio</td><td class="td-promo">"Aplicados y en forma" – Desc. y sorteos TEC, EL, máquinas ejercicio</td><td class="td-dates">16 ene–12 mar</td><td class="td-disc">Desc.+Sorteo</td><td>✅ Activo</td></tr>
+        <tr><td>🇭🇳 HN</td><td class="td-retailer">Diunsa HN</td><td><span class="tag tag-mg">MG</span></td><td>EL / LB / TEC</td><td class="td-promo">Descuentos EL, Línea blanca, TEC</td><td class="td-dates">Hasta 4 mar</td><td class="td-disc">Desc.</td><td>✅ Activo</td></tr>
+        <tr><td>🇭🇳 HN</td><td class="td-retailer">Diunsa HN</td><td><span class="tag tag-mg">MG</span></td><td>EL / Maletines</td><td class="td-promo">"Liquidación total" EL, maletines</td><td class="td-dates">Hasta 14 mar</td><td class="td-disc">Liq.</td><td>✅ Activo</td></tr>
+        <tr><td>🇭🇳 HN</td><td class="td-retailer">Diunsa HN</td><td><span class="tag tag-mg">MG</span></td><td>Motos / Cuatrimotos</td><td class="td-promo">"Siempre sí al ahorro de verano" – motos, cuatrimotos, mototaxi</td><td class="td-dates">Hasta 4 mar</td><td class="td-disc">Desc.</td><td>✅ Activo</td></tr>
+        <tr><td>🇭🇳 HN</td><td class="td-retailer">Diunsa HN</td><td><span class="tag tag-hog">Hogar</span></td><td>Hogar desde L19</td><td class="td-promo">"Liquidación producto de hogar desde L19"</td><td class="td-dates">Sin especif.</td><td class="td-disc">desde L19</td><td><span class="badge-estimada">Sin cierre</span></td></tr>
+        <tr><td>🇭🇳 HN</td><td class="td-retailer">Diunsa HN</td><td><span class="tag tag-tec">TEC</span></td><td>EL / MG / TEC</td><td class="td-promo">"Dos días para ahorrar en grande" – Desc. EL, MG, TEC</td><td class="td-dates">Hasta 1 mar</td><td class="td-disc">Desc.</td><td>⏳ Terminando</td></tr>
+        <tr><td>🇭🇳 HN</td><td class="td-retailer">La Curacao HN</td><td><span class="tag tag-tec">TEC</span></td><td>TEC / EL / Moto+auto</td><td class="td-promo">"El pase mundialista" – TV, EL, LB, celulares, repuestos + 10% adic.</td><td class="td-dates">23 feb–31 mar</td><td class="td-disc">10% adic.</td><td>✅ Activo</td></tr>
+        <tr><td>🇭🇳 HN</td><td class="td-retailer">La Curacao HN</td><td><span class="tag tag-tec">TEC</span></td><td>Gaming / PC</td><td class="td-promo">Computadoras gaming + Tablet gratis + Microsoft Office</td><td class="td-dates">5 feb–1 mar</td><td class="td-disc">Regalo</td><td>⏳ Terminando</td></tr>
+        <!-- NICARAGUA -->
+        <tr><td>🇳🇮 NI</td><td class="td-retailer">La Colonia NI</td><td><span class="tag tag-mix">Tarjeta</span></td><td>Todos los días</td><td class="td-promo">5% con tarjeta La Colonia BAC (todos los días)</td><td class="td-dates">Mes completo</td><td class="td-disc">5%</td><td>✅ Activo</td></tr>
+        <tr><td>🇳🇮 NI</td><td class="td-retailer">La Colonia NI</td><td><span class="tag tag-mix">Tarjeta</span></td><td>Viernes</td><td class="td-promo">10% con tarjeta La Colonia BAC (viernes)</td><td class="td-dates">Viernes semanal</td><td class="td-disc">10%</td><td>✅ Activo</td></tr>
+        <tr><td>🇳🇮 NI</td><td class="td-retailer">Super Express</td><td><span class="tag tag-abco">ABCO</span></td><td>ABCOPE / Mascotas</td><td class="td-promo">"Super Precio" – desc. esp. ABCOPE y mascotas</td><td class="td-dates">2 ene–2 mar</td><td class="td-disc">Desc.</td><td>⏳ Terminando</td></tr>
+        <tr><td>🇳🇮 NI</td><td class="td-retailer">El Gallo Más Gallo</td><td><span class="tag tag-mg">MG</span></td><td>MG / EL / TEC</td><td class="td-promo">"Credigallo al instante" – desc. + crédito MG, EL, TEC</td><td class="td-dates">Hasta 3 mar</td><td class="td-disc">Desc.+Créd</td><td>⏳ Terminando</td></tr>
+        <tr><td>🇳🇮 NI</td><td class="td-retailer">El Gallo Más Gallo</td><td><span class="tag tag-mix">Online</span></td><td>E-commerce</td><td class="td-promo">"Envío gratis" – primera compra online</td><td class="td-dates">Hasta 3 mar</td><td class="td-disc">Envío gratis</td><td>⏳ Terminando</td></tr>
+        <tr><td>🇳🇮 NI</td><td class="td-retailer">Ahorra Más</td><td><span class="tag tag-abco">ABCO</span></td><td>PE / Mix</td><td class="td-promo">"Ahorratón" – desc. PE, 2x (actualización semanal)</td><td class="td-dates">Mes / semanal</td><td class="td-disc">2x / Desc.</td><td>✅ Activo</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+</div><!-- /content -->
+
+<footer>
+  Fuente: Share Comunicación Digital Publicis, Feb–Mar 2026 &nbsp;·&nbsp; <span>Flash Competitivo CAM – Walmart</span> &nbsp;·&nbsp; Elaborado con base en imágenes de promocionalidad por país
+</footer>
+
+<script>
+function showTab(id) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + id).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
+</body>
+</html>
